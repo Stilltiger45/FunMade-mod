@@ -1,0 +1,51 @@
+name: Release
+
+# Собирает контент из JS-исходников и прикладывает zip мода к релизу.
+# Достаточно запушить тег (например v1.1) — релиз и архив появятся сами:
+#   git tag v1.1 && git push origin v1.1
+
+on:
+  push:
+    tags:
+      - "v*"
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Bun
+        uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: latest
+
+      # Генератор проверяет, что у каждого юнита есть спрайт, и пишет
+      # content/units/*.json + bundles/*.properties. При ошибке шаг падает.
+      - name: Build content and bundles
+        run: bun src/build.js
+
+      # Тот же состав, что и в ручной сборке: папка FunMade-Mod/ с mod.hjson
+      # в корне архива. .git и .github внутрь не попадают.
+      - name: Package mod zip
+        run: |
+          set -euo pipefail
+          mkdir -p dist/FunMade-Mod
+          cp -r mod.hjson package.json content sprites bundles src dist/FunMade-Mod/
+          if [ -f README.md ]; then cp README.md dist/FunMade-Mod/; fi
+          cd dist
+          zip -qr "../FunMade-Mod-${GITHUB_REF_NAME}.zip" FunMade-Mod
+          cd ..
+          unzip -l "FunMade-Mod-${GITHUB_REF_NAME}.zip" | tail -2
+          du -h "FunMade-Mod-${GITHUB_REF_NAME}.zip"
+
+      - name: Attach zip to release
+        uses: softprops/action-gh-release@v2
+        with:
+          files: FunMade-Mod-*.zip
+          fail_on_unmatched_files: true
+          generate_release_notes: true
