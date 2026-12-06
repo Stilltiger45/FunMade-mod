@@ -50,8 +50,26 @@
         "trailLength": 4,
         "trailEffect": "missileTrail",
         "despawnSound": "explosionCleroi",
-        "hitEffect": "hitBulletColor",
-        "despawnEffect": "hitBulletColor",
+        "hitEffect": [
+          "hitBulletColor",
+          {
+            "type": "WaveEffect",
+            "colorFrom": "8ca9e8",
+            "colorTo": "8ca9e8",
+            "lifetime": 9,
+            "strokeFrom": 3
+          }
+        ],
+        "despawnEffect": [
+          "hitBulletColor",
+          {
+            "type": "WaveEffect",
+            "colorFrom": "8ca9e8",
+            "colorTo": "8ca9e8",
+            "lifetime": 9,
+            "strokeFrom": 3
+          }
+        ],
         "shootEffect": "shootBigColor",
         "smokeEffect": "shootSmokeSquare"
       },

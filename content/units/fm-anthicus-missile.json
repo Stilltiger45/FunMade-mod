@@ -1,0 +1,44 @@
+{
+  "template": "MissileUnitType",
+  "speed": 3.35,
+  "maxRange": 6,
+  "lifetime": 100,
+  "health": 55,
+  "lowAltitude": true,
+  "outlineColor": "2d2f39",
+  "trailColor": "8ca9e8",
+  "engineColor": "8ca9e8",
+  "engineSize": 1.75,
+  "weapons": [
+    {
+      "shootSound": "none",
+      "shootCone": 360,
+      "mirror": false,
+      "reload": 1,
+      "shootOnDeath": true,
+      "shootOnDeathEffect": "massiveExplosion",
+      "bullet": {
+        "type": "ExplosionBulletType",
+        "splashDamage": 140,
+        "splashDamageRadius": 25,
+        "collidesAir": false,
+        "shootEffect": [
+          {
+            "type": "WrapEffect",
+            "effect": "dynamicSpikes",
+            "color": "8ca9e8",
+            "rotation": 24
+          },
+          {
+            "type": "WaveEffect",
+            "colorFrom": "8ca9e8",
+            "colorTo": "8ca9e8",
+            "sizeTo": 40,
+            "lifetime": 12,
+            "strokeFrom": 4
+          }
+        ]
+      }
+    }
+  ]
+}

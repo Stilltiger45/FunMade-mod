@@ -228,17 +228,18 @@ export default [
           keepVelocity: false,
           collidesGround: true,
           collidesAir: false,
-          // в оригинале на месте попадания рождается юнит-ракета,
-          // который взрывается на 110 урона в радиусе 25
+          // в оригинале на месте попадания из фрагмента рождается юнит-ракета
+          // fm-quell-missile, которая взрывается на 110 урона в радиусе 25
+          fragRandomSpread: 0,
           fragBullets: 1,
           fragVelocityMin: 1,
           fragOffsetMax: 1,
           fragBullet: {
-            type: "ExplosionBulletType",
+            type: "BulletType",
             speed: 0,
-            splashDamage: 110,
-            splashDamageRadius: 25,
+            keepVelocity: false,
             collidesAir: false,
+            spawnUnit: "fm-quell-missile",
           },
         },
       },
@@ -296,19 +297,14 @@ export default [
         shootCone: 40,
         shoot: { shots: 3, shotDelay: 5 },
         inaccuracy: 28,
-        // в оригинале каждая ракета — юнит (MissileUnitType) со взрывом
-        // 140 урона в радиусе 25 и подавлением; здесь — снаряд с тем же взрывом
+        // в оригинале каждая ракета — юнит MissileUnitType("disrupt-missile")
+        // со взрывом 140 урона в радиусе 25 и подавлением
         bullet: {
-          type: "MissileBulletType",
-          speed: 4.6,
-          damage: 140,
-          splashDamage: 140,
-          splashDamageRadius: 25,
-          lifetime: 70,
-          width: 10,
-          height: 10,
+          type: "BulletType",
+          speed: 0,
+          keepVelocity: false,
           collidesAir: false,
-          homingPower: 0.04,
+          spawnUnit: "fm-disrupt-missile",
         },
       },
     ],

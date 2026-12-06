@@ -58,11 +58,43 @@
         "frontColor": "ffffff",
         "trailWidth": 1.5,
         "trailLength": 5,
-        "hitEffect": "hitSquaresColor",
-        "despawnEffect": "hitSquaresColor"
+        "hitEffect": [
+          "hitSquaresColor",
+          "squareWaveEffect"
+        ],
+        "despawnEffect": [
+          "hitSquaresColor",
+          "squareWaveEffect"
+        ]
       },
       "shootSound": "shootAvert",
       "layerOffset": -0.01
+    }
+  ],
+  "engines": [
+    {
+      "x": 8.75,
+      "y": -9.5,
+      "radius": 3,
+      "rotation": 315
+    },
+    {
+      "x": -8.75,
+      "y": -9.5,
+      "radius": 3,
+      "rotation": 225
+    },
+    {
+      "x": 9.75,
+      "y": -4,
+      "radius": 3,
+      "rotation": 315
+    },
+    {
+      "x": -9.75,
+      "y": -4,
+      "radius": 3,
+      "rotation": 225
     }
   ]
 }

@@ -89,7 +89,20 @@
         "trailWidth": 4,
         "trailLength": 9,
         "hitEffect": "massiveExplosion",
-        "despawnEffect": "massiveExplosion"
+        "despawnEffect": "massiveExplosion",
+        "shootEffect": {
+          "type": "ExplosionEffect",
+          "lifetime": 40,
+          "waveStroke": 4,
+          "waveRad": 15,
+          "smokeSize": 5,
+          "smokes": 8,
+          "smokeSizeBase": 0,
+          "sparks": 8,
+          "sparkRad": 40,
+          "sparkLen": 4,
+          "sparkStroke": 3
+        }
       },
       "shootSound": "shootConquer",
       "layerOffset": 0.1,

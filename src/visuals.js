@@ -19,6 +19,9 @@ export default {
         weapon: {
           ejectEffect: "casing1",
         },
+        bullet: {
+          lifetime: 60,
+        },
       },
     ],
   },
@@ -31,6 +34,7 @@ export default {
           shootSound: "shootFlame",
         },
         bullet: {
+          lifetime: 13,
           shootEffect: "shootSmallFlame",
           hitEffect: "hitFlameSmall",
         },
@@ -71,6 +75,7 @@ export default {
           shootSound: "shootScepter",
         },
         bullet: {
+          lifetime: 27,
           shootEffect: "shootBig",
           hitEffect: "blastExplosion",
           lightningColor: "f3e979",
@@ -104,10 +109,12 @@ export default {
           shootSound: "shootReign",
         },
         bullet: {
+          lifetime: 15,
           shootEffect: "shootBig",
           hitEffect: "blastExplosion",
           despawnSound: "explosion",
           fragBullet: {
+            lifetime: 20,
             hitEffect: "flakExplosion",
           },
         },
@@ -127,6 +134,7 @@ export default {
         },
         bullet: {
           shootEffect: "shootSmall",
+          lifetime: 57,
         },
       },
     ],
@@ -146,6 +154,7 @@ export default {
           shootEffect: "shootSmall",
           hitColor: "bf92f9",
           color: "bf92f9",
+          lifetime: 35,
         },
       },
       {
@@ -156,6 +165,7 @@ export default {
           shootEffect: "shootSmall",
           hitColor: "bf92f9",
           color: "bf92f9",
+          lifetime: 25,
         },
       },
     ],
@@ -190,6 +200,7 @@ export default {
         bullet: {
           hitEffect: "sapExplosion",
           despawnSound: "explosionArtilleryShock",
+          lifetime: 70,
           backColor: "6d56bf",
           frontColor: "bf92f9",
           lightningColor: "bf92f9",
@@ -226,6 +237,7 @@ export default {
         bullet: {
           despawnSound: "explosionArtilleryShockBig",
           hitEffect: "sapExplosion",
+          lifetime: 80,
           backColor: "6d56bf",
           frontColor: "bf92f9",
           lightningColor: "bf92f9",
@@ -237,6 +249,7 @@ export default {
           fragBullet: {
             despawnSound: "explosionArtilleryShock",
             hitEffect: "sapExplosion",
+            lifetime: 90,
             backColor: "6d56bf",
             frontColor: "bf92f9",
             lightningColor: "bf92f9",
@@ -280,6 +293,7 @@ export default {
           ejectEffect: "casing1",
         },
         bullet: {
+          lifetime: 32,
           shootEffect: "shootSmall",
           smokeEffect: "shootSmallSmoke",
         },
@@ -317,6 +331,7 @@ export default {
           shootSound: "shootMissileLong",
         },
         bullet: {
+          lifetime: 50,
           trailColor: "d06b53",
           backColor: "d06b53",
           frontColor: "ffa665",
@@ -353,6 +368,7 @@ export default {
           shootSound: "shootSpectre",
         },
         bullet: {
+          lifetime: 25,
           shootEffect: "shootBig",
         },
       },
@@ -412,6 +428,7 @@ export default {
           shootSound: "shootMissilePlasmaShort",
         },
         bullet: {
+          lifetime: 50,
           shootEffect: "shootHeal",
           smokeEffect: "hitLaser",
           hitEffect: "hitLaser",
@@ -436,6 +453,7 @@ export default {
           shootSound: "shootLaser",
         },
         bullet: {
+          lifetime: 35,
           backColor: "98ffa9",
           frontColor: "ffffff",
         },
@@ -445,6 +463,7 @@ export default {
           shootSound: "shootLaser",
         },
         bullet: {
+          lifetime: 35,
           backColor: "98ffa9",
           frontColor: "ffffff",
         },
@@ -470,6 +489,7 @@ export default {
           frontColor: "ffffff",
           hitSound: "explosionQuad",
           hitShake: 4,
+          lifetime: 70,
           despawnEffect: "greenBomb",
           hitEffect: "massiveExplosion",
         },
@@ -500,6 +520,7 @@ export default {
           sprite: "missile-large",
           smokeEffect: "shootBigSmoke",
           shootEffect: "shootBigColor",
+          lifetime: 40,
           hitColor: "feb380",
           backColor: "feb380",
           trailColor: "feb380",
@@ -544,6 +565,7 @@ export default {
         },
         bullet: {
           sprite: "missile-large",
+          lifetime: 28,
           hitColor: "feb380",
           backColor: "feb380",
           trailColor: "feb380",
@@ -557,6 +579,7 @@ export default {
           trailEffect: "hitSquaresColor",
           fragBullet: {
             sprite: "missile-large",
+            lifetime: 15,
             hitColor: "feb380",
             backColor: "feb380",
             trailColor: "feb380",
@@ -583,6 +606,7 @@ export default {
         },
         bullet: {
           sprite: "missile-large",
+          lifetime: 16,
           shootEffect: "shootTitan",
           smokeEffect: "shootSmokeTitan",
           hitColor: "feb380",
@@ -596,6 +620,7 @@ export default {
           despawnSound: "explosionDull",
           fragBullet: {
             sprite: "missile-large",
+            lifetime: 10,
             hitColor: "feb380",
             backColor: "feb380",
             trailColor: "feb380",
@@ -613,6 +638,7 @@ export default {
         },
         bullet: {
           sprite: "missile-large",
+          lifetime: 15,
           shootEffect: "sparkShoot",
           smokeEffect: "shootBigSmoke",
           hitColor: "feb380",
@@ -640,6 +666,7 @@ export default {
         },
         bullet: {
           sprite: "missile-large",
+          lifetime: 35,
           smokeEffect: "shootSmokeTitan",
           hitColor: "feb380",
           backColor: "feb380",
@@ -649,6 +676,19 @@ export default {
           trailLength: 9,
           hitEffect: "massiveExplosion",
           despawnEffect: "massiveExplosion",
+          shootEffect: {
+            type: "ExplosionEffect",
+            lifetime: 40,
+            waveStroke: 4,
+            waveRad: 15,
+            smokeSize: 5,
+            smokes: 8,
+            smokeSizeBase: 0,
+            sparks: 8,
+            sparkRad: 40,
+            sparkLen: 4,
+            sparkStroke: 3,
+          },
         },
       },
     ],
@@ -671,10 +711,29 @@ export default {
           backColor: "8ca9e8",
           hitColor: "8ca9e8",
           frontColor: "ffffff",
+          lifetime: 46,
           trailLength: 27,
           trailWidth: 2.5,
-          hitEffect: "hitSquaresColor",
-          despawnEffect: "hitSquaresColor",
+          hitEffect: [
+            "hitSquaresColor",
+            {
+              type: "WaveEffect",
+              colorFrom: "8ca9e8",
+              colorTo: "8ca9e8",
+              lifetime: 9,
+              strokeFrom: 2,
+            },
+          ],
+          despawnEffect: [
+            "hitSquaresColor",
+            {
+              type: "WaveEffect",
+              colorFrom: "8ca9e8",
+              colorTo: "8ca9e8",
+              lifetime: 9,
+              strokeFrom: 2,
+            },
+          ],
         },
       },
     ],
@@ -698,12 +757,31 @@ export default {
           trailColor: "8ca9e8",
           hitColor: "8ca9e8",
           frontColor: "ffffff",
+          lifetime: 40,
           trailWidth: 2,
           trailLength: 4,
           trailEffect: "missileTrail",
           despawnSound: "explosionCleroi",
-          hitEffect: "hitBulletColor",
-          despawnEffect: "hitBulletColor",
+          hitEffect: [
+            "hitBulletColor",
+            {
+              type: "WaveEffect",
+              colorFrom: "8ca9e8",
+              colorTo: "8ca9e8",
+              lifetime: 9,
+              strokeFrom: 3,
+            },
+          ],
+          despawnEffect: [
+            "hitBulletColor",
+            {
+              type: "WaveEffect",
+              colorFrom: "8ca9e8",
+              colorTo: "8ca9e8",
+              lifetime: 9,
+              strokeFrom: 3,
+            },
+          ],
           shootEffect: "shootBigColor",
           smokeEffect: "shootSmokeSquare",
         },
@@ -732,7 +810,17 @@ export default {
           cooldownTime: 60,
         },
         bullet: {
-          shootEffect: "shootBigColor",
+          shootEffect: [
+            "shootBigColor",
+            {
+              type: "WaveEffect",
+              colorFrom: "8ca9e8",
+              colorTo: "8ca9e8",
+              sizeTo: 15,
+              lifetime: 12,
+              strokeFrom: 3,
+            },
+          ],
           smokeEffect: "shootBigSmoke2",
         },
       },
@@ -752,6 +840,7 @@ export default {
           heatColor: "ff0000",
         },
         bullet: {
+          lifetime: 55,
           shootEffect: "shootBig2",
           smokeEffect: "shootSmokeTitan",
           frontColor: "ffffff",
@@ -763,6 +852,18 @@ export default {
           trailWidth: 2.8,
           trailLength: 20,
           despawnSound: "explosionDull",
+          hitEffect: {
+            type: "ExplosionEffect",
+            lifetime: 20,
+            waveStroke: 2,
+            waveRad: 12,
+            smokeSize: 0,
+            smokeSizeBase: 0,
+            sparks: 10,
+            sparkRad: 35,
+            sparkLen: 4,
+            sparkStroke: 1.5,
+          },
         },
       },
     ],
@@ -781,10 +882,14 @@ export default {
           heatColor: "ff0000",
         },
         bullet: {
+          lifetime: 60,
           shootEffect: "shootBigColor",
           smokeEffect: "shootSmokeSquareBig",
           frontColor: "ffffff",
-          trailEffect: "artilleryTrail",
+          trailEffect: [
+            "artilleryTrail",
+            "artilleryTrailSmoke",
+          ],
           lightColor: "8ca9e8",
           trailColor: "8ca9e8",
           hitColor: "8ca9e8",
@@ -794,8 +899,33 @@ export default {
           trailWidth: 4.5,
           trailLength: 19,
           despawnSound: "explosionDull",
+          hitEffect: {
+            type: "ExplosionEffect",
+            lifetime: 50,
+            waveStroke: 5,
+            waveRad: 45,
+            smokeSize: 0,
+            smokeSizeBase: 0,
+            sparks: 10,
+            sparkRad: 25,
+            sparkLen: 8,
+            sparkStroke: 3,
+          },
+          despawnEffect: {
+            type: "ExplosionEffect",
+            lifetime: 50,
+            waveStroke: 5,
+            waveRad: 45,
+            smokeSize: 0,
+            smokeSizeBase: 0,
+            sparks: 10,
+            sparkRad: 25,
+            sparkLen: 8,
+            sparkStroke: 3,
+          },
           despawnShake: 5,
           fragBullet: {
+            lifetime: 40,
             shootEffect: "shootBigColor",
             smokeEffect: "shootSmokeSquareBig",
             frontColor: "ffffff",
@@ -807,8 +937,36 @@ export default {
             lightOpacity: 0.7,
             trailWidth: 2.2,
             trailLength: 7,
-            hitEffect: "blastExplosion",
-            despawnEffect: "blastExplosion",
+            hitEffect: [
+              {
+                type: "ExplosionEffect",
+                lifetime: 30,
+                waveStroke: 2,
+                waveRad: 5,
+                smokeSize: 0,
+                smokeSizeBase: 0,
+                sparks: 5,
+                sparkRad: 20,
+                sparkLen: 6,
+                sparkStroke: 2,
+              },
+              "blastExplosion",
+            ],
+            despawnEffect: [
+              {
+                type: "ExplosionEffect",
+                lifetime: 30,
+                waveStroke: 2,
+                waveRad: 5,
+                smokeSize: 0,
+                smokeSizeBase: 0,
+                sparks: 5,
+                sparkRad: 20,
+                sparkLen: 6,
+                sparkStroke: 2,
+              },
+              "blastExplosion",
+            ],
           },
         },
       },
@@ -829,6 +987,7 @@ export default {
           baseRotation: -35,
         },
         bullet: {
+          lifetime: 30,
           shootEffect: "sparkShoot",
           smokeEffect: "shootBigSmoke",
           frontColor: "ffffff",
@@ -845,6 +1004,32 @@ export default {
   avert: {
     unit: {
       engineSize: 0,
+      engines: [
+        {
+          x: 8.75,
+          y: -9.5,
+          radius: 3,
+          rotation: 315,
+        },
+        {
+          x: -8.75,
+          y: -9.5,
+          radius: 3,
+          rotation: 225,
+        },
+        {
+          x: 9.75,
+          y: -4,
+          radius: 3,
+          rotation: 315,
+        },
+        {
+          x: -9.75,
+          y: -4,
+          radius: 3,
+          rotation: 225,
+        },
+      ],
     },
     weapons: [
       {
@@ -853,14 +1038,22 @@ export default {
           layerOffset: -0.01,
         },
         bullet: {
+          lifetime: 18,
           shootEffect: "sparkShoot",
           smokeEffect: "shootBigSmoke",
           frontColor: "ffffff",
           trailWidth: 1.5,
           trailLength: 5,
-          hitEffect: "hitSquaresColor",
-          despawnEffect: "hitSquaresColor",
+          hitEffect: [
+            "hitSquaresColor",
+            "squareWaveEffect",
+          ],
+          despawnEffect: [
+            "hitSquaresColor",
+            "squareWaveEffect",
+          ],
           fragBullet: {
+            lifetime: 14,
             frontColor: "ffffff",
             trailWidth: 1.2,
             trailLength: 4,
@@ -876,6 +1069,20 @@ export default {
   obviate: {
     unit: {
       engineSize: 4.3,
+      engines: [
+        {
+          x: 9.5,
+          y: -11.5,
+          radius: 3.1,
+          rotation: 315,
+        },
+        {
+          x: -9.5,
+          y: -11.5,
+          radius: 3.1,
+          rotation: 225,
+        },
+      ],
     },
     weapons: [
       {
@@ -883,17 +1090,43 @@ export default {
           shootSound: "explosionObviate",
         },
         bullet: {
-          shootEffect: "shootTitan",
+          shootEffect: [
+            "shootTitan",
+            {
+              type: "WaveEffect",
+              colorTo: "6d56bf",
+              sizeTo: 26,
+              lifetime: 14,
+              strokeFrom: 4,
+            },
+          ],
           smokeEffect: "shootSmokeTitan",
           hitColor: "bf92f9",
           despawnSound: "explosionArtilleryShock",
           sprite: "large-orb",
           trailEffect: "missileTrail",
+          lifetime: 60,
           backColor: "6d56bf",
           frontColor: "bf92f9",
           trailColor: "6d56bf",
           trailLength: 12,
           trailWidth: 2.2,
+          despawnEffect: {
+            type: "ExplosionEffect",
+            waveColor: "bf92f9",
+            smokeColor: "7f7f7f",
+            sparkColor: "665c9f",
+            waveStroke: 4,
+            waveRad: 40,
+          },
+          hitEffect: {
+            type: "ExplosionEffect",
+            waveColor: "bf92f9",
+            smokeColor: "7f7f7f",
+            sparkColor: "665c9f",
+            waveStroke: 4,
+            waveRad: 40,
+          },
           lightningColor: "bf92f9",
         },
       },
@@ -905,6 +1138,32 @@ export default {
     unit: {
       engineSize: 4.8,
       loopSound: "loopHover",
+      engines: [
+        {
+          x: 15.5,
+          y: -15,
+          radius: 3.9,
+          rotation: 315,
+        },
+        {
+          x: -15.5,
+          y: -15,
+          radius: 3.9,
+          rotation: 225,
+        },
+        {
+          x: 18,
+          y: -7.25,
+          radius: 3,
+          rotation: 315,
+        },
+        {
+          x: -18,
+          y: -7.25,
+          radius: 3,
+          rotation: 225,
+        },
+      ],
     },
     weapons: [
       {
@@ -934,6 +1193,32 @@ export default {
       engineSize: 6,
       engineOffset: 25.25,
       loopSound: "loopHover",
+      engines: [
+        {
+          x: 23.75,
+          y: -14,
+          radius: 5,
+          rotation: 330,
+        },
+        {
+          x: -23.75,
+          y: -14,
+          radius: 5,
+          rotation: 210,
+        },
+        {
+          x: 22.25,
+          y: -23.75,
+          radius: 4,
+          rotation: 315,
+        },
+        {
+          x: -22.25,
+          y: -23.75,
+          radius: 4,
+          rotation: 225,
+        },
+      ],
     },
     weapons: [
       {
@@ -953,6 +1238,32 @@ export default {
   evoke: {
     unit: {
       engineSize: 0,
+      engines: [
+        {
+          x: 5.25,
+          y: 4.75,
+          radius: 2.2,
+          rotation: 45,
+        },
+        {
+          x: -5.25,
+          y: 4.75,
+          radius: 2.2,
+          rotation: 135,
+        },
+        {
+          x: 5.75,
+          y: -5.5,
+          radius: 2.2,
+          rotation: 315,
+        },
+        {
+          x: -5.75,
+          y: -5.5,
+          radius: 2.2,
+          rotation: 225,
+        },
+      ],
     },
   },
 
@@ -961,6 +1272,20 @@ export default {
     unit: {
       engineOffset: 7.2,
       engineSize: 3.1,
+      engines: [
+        {
+          x: 6.25,
+          y: -0.25,
+          radius: 2.4,
+          rotation: 300,
+        },
+        {
+          x: -6.25,
+          y: -0.25,
+          radius: 2.4,
+          rotation: 240,
+        },
+      ],
     },
     weapons: [
       {
@@ -976,7 +1301,121 @@ export default {
     unit: {
       engineOffset: 7.5,
       engineSize: 3.4,
+      engines: [
+        {
+          x: 8.75,
+          y: -3.25,
+          radius: 2.7,
+          rotation: 315,
+        },
+        {
+          x: -8.75,
+          y: -3.25,
+          radius: 2.7,
+          rotation: 225,
+        },
+        {
+          x: 7,
+          y: -8.75,
+          radius: 2.7,
+          rotation: 315,
+        },
+        {
+          x: -7,
+          y: -8.75,
+          radius: 2.7,
+          rotation: 225,
+        },
+      ],
     },
+  },
+
+  // anthicus-missile
+  "anthicus-missile": {
+    unit: {
+      trailColor: "8ca9e8",
+      engineSize: 1.75,
+      outlineColor: "2d2f39",
+    },
+    weapons: [
+      {
+        weapon: {
+          shootOnDeathEffect: "massiveExplosion",
+        },
+        bullet: {
+          shootEffect: [
+            {
+              type: "WrapEffect",
+              effect: "dynamicSpikes",
+              color: "8ca9e8",
+              rotation: 24,
+            },
+            {
+              type: "WaveEffect",
+              colorFrom: "8ca9e8",
+              colorTo: "8ca9e8",
+              sizeTo: 40,
+              lifetime: 12,
+              strokeFrom: 4,
+            },
+          ],
+        },
+      },
+    ],
+  },
+
+  // quell-missile
+  "quell-missile": {
+    unit: {
+      outlineColor: "2d2f39",
+      engineColor: "6d56bf",
+    },
+    weapons: [
+      {
+        weapon: {
+          shootOnDeathEffect: "massiveExplosion",
+        },
+        bullet: {
+          shootEffect: {
+            type: "WrapEffect",
+            effect: "shootQuellPulse",
+          },
+        },
+      },
+    ],
+  },
+
+  // disrupt-missile
+  "disrupt-missile": {
+    unit: {
+      outlineColor: "2d2f39",
+      engineSize: 3,
+      engineColor: "6d56bf",
+    },
+    weapons: [
+      {
+        weapon: {
+          shootOnDeathEffect: "massiveExplosion",
+        },
+        bullet: {
+          shootEffect: {
+            type: "ExplosionEffect",
+            lifetime: 50,
+            waveStroke: 5,
+            waveLife: 12,
+            waveColor: "b8a6ff",
+            waveRad: 40,
+            smokeSize: 4,
+            smokes: 7,
+            smokeSizeBase: 0,
+            sparks: 10,
+            sparkRad: 40,
+            sparkLen: 6,
+            sparkStroke: 2,
+          },
+        },
+      },
+    ],
   },
 
 };

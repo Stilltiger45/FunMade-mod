@@ -194,20 +194,15 @@ export default [
         shootStatus: "slow",
         rotate: true,
         shoot: { shots: 2, shotDelay: 6 },
-        // В оригинале здесь spawning юнита-ракеты (MissileUnitType) с взрывом
-        // 140 урона в радиусе 25; в JSON юнит внутрь пули не вложить,
-        // поэтому ракета заменена на самонаводящийся снаряд с тем же взрывом.
+        // В оригинале снаряд не летит сам: он сразу спавнит юнит-ракету
+        // (spawnUnit = new MissileUnitType("anthicus-missile")), которая
+        // летит и взрывается на 140 урона в радиусе 25.
         bullet: {
-          type: "MissileBulletType",
-          speed: 3.35,
-          damage: 140,
-          splashDamage: 140,
-          splashDamageRadius: 25,
-          lifetime: 100,
-          width: 8,
-          height: 8,
-          collidesAir: false,
-          homingPower: 0.05,
+          type: "BulletType",
+          speed: 0,
+          keepVelocity: false,
+          inaccuracy: 2,
+          spawnUnit: "fm-anthicus-missile",
         },
       },
     ],

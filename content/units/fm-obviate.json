@@ -53,7 +53,16 @@
         "lightningDamage": 17,
         "lightningLength": 2,
         "lightningLengthRand": 8,
-        "shootEffect": "shootTitan",
+        "shootEffect": [
+          "shootTitan",
+          {
+            "type": "WaveEffect",
+            "colorTo": "6d56bf",
+            "sizeTo": 26,
+            "lifetime": 14,
+            "strokeFrom": 4
+          }
+        ],
         "smokeEffect": "shootSmokeTitan",
         "hitColor": "bf92f9",
         "despawnSound": "explosionArtilleryShock",
@@ -63,9 +72,39 @@
         "trailColor": "6d56bf",
         "trailLength": 12,
         "trailWidth": 2.2,
+        "despawnEffect": {
+          "type": "ExplosionEffect",
+          "waveColor": "bf92f9",
+          "smokeColor": "7f7f7f",
+          "sparkColor": "665c9f",
+          "waveStroke": 4,
+          "waveRad": 40
+        },
+        "hitEffect": {
+          "type": "ExplosionEffect",
+          "waveColor": "bf92f9",
+          "smokeColor": "7f7f7f",
+          "sparkColor": "665c9f",
+          "waveStroke": 4,
+          "waveRad": 40
+        },
         "lightningColor": "bf92f9"
       },
       "shootSound": "explosionObviate"
+    }
+  ],
+  "engines": [
+    {
+      "x": 9.5,
+      "y": -11.5,
+      "radius": 3.1,
+      "rotation": 315
+    },
+    {
+      "x": -9.5,
+      "y": -11.5,
+      "radius": 3.1,
+      "rotation": 225
     }
   ]
 }

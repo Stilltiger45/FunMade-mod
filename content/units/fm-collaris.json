@@ -90,13 +90,44 @@
           "lightOpacity": 0.7,
           "trailWidth": 2.2,
           "trailLength": 7,
-          "hitEffect": "blastExplosion",
-          "despawnEffect": "blastExplosion"
+          "hitEffect": [
+            {
+              "type": "ExplosionEffect",
+              "lifetime": 30,
+              "waveStroke": 2,
+              "waveRad": 5,
+              "smokeSize": 0,
+              "smokeSizeBase": 0,
+              "sparks": 5,
+              "sparkRad": 20,
+              "sparkLen": 6,
+              "sparkStroke": 2
+            },
+            "blastExplosion"
+          ],
+          "despawnEffect": [
+            {
+              "type": "ExplosionEffect",
+              "lifetime": 30,
+              "waveStroke": 2,
+              "waveRad": 5,
+              "smokeSize": 0,
+              "smokeSizeBase": 0,
+              "sparks": 5,
+              "sparkRad": 20,
+              "sparkLen": 6,
+              "sparkStroke": 2
+            },
+            "blastExplosion"
+          ]
         },
         "shootEffect": "shootBigColor",
         "smokeEffect": "shootSmokeSquareBig",
         "frontColor": "ffffff",
-        "trailEffect": "artilleryTrail",
+        "trailEffect": [
+          "artilleryTrail",
+          "artilleryTrailSmoke"
+        ],
         "lightColor": "8ca9e8",
         "trailColor": "8ca9e8",
         "hitColor": "8ca9e8",
@@ -105,7 +136,31 @@
         "lightOpacity": 0.7,
         "trailWidth": 4.5,
         "trailLength": 19,
-        "despawnSound": "explosionDull"
+        "despawnSound": "explosionDull",
+        "hitEffect": {
+          "type": "ExplosionEffect",
+          "lifetime": 50,
+          "waveStroke": 5,
+          "waveRad": 45,
+          "smokeSize": 0,
+          "smokeSizeBase": 0,
+          "sparks": 10,
+          "sparkRad": 25,
+          "sparkLen": 8,
+          "sparkStroke": 3
+        },
+        "despawnEffect": {
+          "type": "ExplosionEffect",
+          "lifetime": 50,
+          "waveStroke": 5,
+          "waveRad": 45,
+          "smokeSize": 0,
+          "smokeSizeBase": 0,
+          "sparks": 10,
+          "sparkRad": 25,
+          "sparkLen": 8,
+          "sparkStroke": 3
+        }
       },
       "shootSound": "shootCollaris",
       "layerOffset": 0.02,

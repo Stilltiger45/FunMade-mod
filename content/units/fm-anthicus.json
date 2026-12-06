@@ -44,17 +44,22 @@
         "shotDelay": 6
       },
       "bullet": {
-        "type": "MissileBulletType",
-        "speed": 3.35,
-        "damage": 140,
-        "splashDamage": 140,
-        "splashDamageRadius": 25,
-        "lifetime": 100,
-        "width": 8,
-        "height": 8,
-        "collidesAir": false,
-        "homingPower": 0.05,
-        "shootEffect": "shootBigColor",
+        "type": "BulletType",
+        "speed": 0,
+        "keepVelocity": false,
+        "inaccuracy": 2,
+        "spawnUnit": "fm-anthicus-missile",
+        "shootEffect": [
+          "shootBigColor",
+          {
+            "type": "WaveEffect",
+            "colorFrom": "8ca9e8",
+            "colorTo": "8ca9e8",
+            "sizeTo": 15,
+            "lifetime": 12,
+            "strokeFrom": 3
+          }
+        ],
         "smokeEffect": "shootBigSmoke2"
       },
       "shootSound": "shootMissileLarge",

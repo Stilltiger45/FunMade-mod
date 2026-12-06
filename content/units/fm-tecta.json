@@ -80,7 +80,19 @@
         "lightOpacity": 0.7,
         "trailWidth": 2.8,
         "trailLength": 20,
-        "despawnSound": "explosionDull"
+        "despawnSound": "explosionDull",
+        "hitEffect": {
+          "type": "ExplosionEffect",
+          "lifetime": 20,
+          "waveStroke": 2,
+          "waveRad": 12,
+          "smokeSize": 0,
+          "smokeSizeBase": 0,
+          "sparks": 10,
+          "sparkRad": 35,
+          "sparkLen": 4,
+          "sparkStroke": 1.5
+        }
       },
       "shootSound": "shootMalign",
       "heatColor": "ff0000"

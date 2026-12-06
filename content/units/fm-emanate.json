@@ -55,5 +55,31 @@
         "maxRange": 65
       }
     }
+  ],
+  "engines": [
+    {
+      "x": 8.75,
+      "y": -3.25,
+      "radius": 2.7,
+      "rotation": 315
+    },
+    {
+      "x": -8.75,
+      "y": -3.25,
+      "radius": 2.7,
+      "rotation": 225
+    },
+    {
+      "x": 7,
+      "y": -8.75,
+      "radius": 2.7,
+      "rotation": 315
+    },
+    {
+      "x": -7,
+      "y": -8.75,
+      "radius": 2.7,
+      "rotation": 225
+    }
   ]
 }

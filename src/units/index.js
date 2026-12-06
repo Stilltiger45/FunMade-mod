@@ -8,6 +8,7 @@ import support from "./support.js";
 import erekirTanks from "./erekir-tanks.js";
 import erekirMechs from "./erekir-mechs.js";
 import erekirAir from "./erekir-air.js";
+import erekirMissiles from "./erekir-missiles.js";
 
 export const units = [
   // Serpulo
@@ -21,4 +22,5 @@ export const units = [
   ...erekirTanks, // stell, locus, precept, vanquish, conquer
   ...erekirMechs, // merui, cleroi, anthicus, tecta, collaris
   ...erekirAir, // elude, avert, obviate, quell, disrupt, evoke, incite, emanate
+  ...erekirMissiles, // anthicus-missile, quell-missile, disrupt-missile
 ];

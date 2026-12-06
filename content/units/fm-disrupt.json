@@ -47,16 +47,11 @@
       },
       "inaccuracy": 28,
       "bullet": {
-        "type": "MissileBulletType",
-        "speed": 4.6,
-        "damage": 140,
-        "splashDamage": 140,
-        "splashDamageRadius": 25,
-        "lifetime": 70,
-        "width": 10,
-        "height": 10,
+        "type": "BulletType",
+        "speed": 0,
+        "keepVelocity": false,
         "collidesAir": false,
-        "homingPower": 0.04,
+        "spawnUnit": "fm-disrupt-missile",
         "shootEffect": "sparkShoot",
         "smokeEffect": "shootSmokeTitan"
       },
@@ -64,5 +59,31 @@
       "layerOffset": -20
     }
   ],
-  "loopSound": "loopHover"
+  "loopSound": "loopHover",
+  "engines": [
+    {
+      "x": 23.75,
+      "y": -14,
+      "radius": 5,
+      "rotation": 330
+    },
+    {
+      "x": -23.75,
+      "y": -14,
+      "radius": 5,
+      "rotation": 210
+    },
+    {
+      "x": 22.25,
+      "y": -23.75,
+      "radius": 4,
+      "rotation": 315
+    },
+    {
+      "x": -22.25,
+      "y": -23.75,
+      "radius": 4,
+      "rotation": 225
+    }
+  ]
 }

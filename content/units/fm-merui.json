@@ -55,8 +55,26 @@
         "frontColor": "ffffff",
         "trailLength": 27,
         "trailWidth": 2.5,
-        "hitEffect": "hitSquaresColor",
-        "despawnEffect": "hitSquaresColor"
+        "hitEffect": [
+          "hitSquaresColor",
+          {
+            "type": "WaveEffect",
+            "colorFrom": "8ca9e8",
+            "colorTo": "8ca9e8",
+            "lifetime": 9,
+            "strokeFrom": 2
+          }
+        ],
+        "despawnEffect": [
+          "hitSquaresColor",
+          {
+            "type": "WaveEffect",
+            "colorFrom": "8ca9e8",
+            "colorTo": "8ca9e8",
+            "lifetime": 9,
+            "strokeFrom": 2
+          }
+        ]
       },
       "shootSound": "shootMerui",
       "heatColor": "ab3400"
