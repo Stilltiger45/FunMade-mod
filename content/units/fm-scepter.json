@@ -49,8 +49,14 @@
           "damage": 5,
           "lightningLength": 3,
           "lightningLengthRand": 4
-        }
-      }
+        },
+        "shootEffect": "shootBig",
+        "hitEffect": "blastExplosion",
+        "lightningColor": "f3e979",
+        "despawnSound": "shockBullet"
+      },
+      "ejectEffect": "casing3",
+      "shootSound": "shootScepter"
     },
     {
       "name": "scepter-mount",
@@ -68,7 +74,9 @@
         "lifetime": 17.33,
         "shrinkX": 0.6,
         "shrinkY": 0
-      }
+      },
+      "ejectEffect": "casing1",
+      "shootSound": "shootScepterSecondary"
     },
     {
       "name": "scepter-mount",
@@ -86,7 +94,10 @@
         "lifetime": 17.33,
         "shrinkX": 0.6,
         "shrinkY": 0
-      }
+      },
+      "ejectEffect": "casing1",
+      "shootSound": "shootScepterSecondary"
     }
-  ]
+  ],
+  "stepSound": "mechStep"
 }

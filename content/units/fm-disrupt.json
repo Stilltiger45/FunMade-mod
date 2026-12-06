@@ -56,8 +56,13 @@
         "width": 10,
         "height": 10,
         "collidesAir": false,
-        "homingPower": 0.04
-      }
+        "homingPower": 0.04,
+        "shootEffect": "sparkShoot",
+        "smokeEffect": "shootSmokeTitan"
+      },
+      "shootSound": "shootMissileLarge",
+      "layerOffset": -20
     }
-  ]
+  ],
+  "loopSound": "loopHover"
 }

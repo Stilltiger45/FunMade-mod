@@ -38,7 +38,9 @@
         "lifetime": 50,
         "status": "blasted",
         "statusDuration": 60
-      }
+      },
+      "ejectEffect": "casing1",
+      "shootSound": "shootMissile"
     },
     {
       "name": "missiles-mount",
@@ -62,7 +64,9 @@
         "lifetime": 50,
         "status": "blasted",
         "statusDuration": 60
-      }
+      },
+      "ejectEffect": "casing1",
+      "shootSound": "shootMissile"
     },
     {
       "name": "large-bullet-mount",
@@ -80,8 +84,12 @@
         "damage": 55,
         "width": 12,
         "height": 18,
-        "lifetime": 25
-      }
+        "lifetime": 25,
+        "shootEffect": "shootBig"
+      },
+      "ejectEffect": "casing1",
+      "shootSound": "shootSpectre"
     }
-  ]
+  ],
+  "loopSound": "loopHover"
 }

@@ -16,7 +16,8 @@
         "width": 7,
         "height": 9,
         "lifetime": 60
-      }
+      },
+      "ejectEffect": "casing1"
     }
   ]
 }

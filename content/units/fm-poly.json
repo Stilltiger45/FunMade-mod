@@ -42,8 +42,16 @@
         "lifetime": 50,
         "scaleKeepVelocity": true,
         "healPercent": 5.5,
-        "collidesTeam": true
-      }
+        "collidesTeam": true,
+        "shootEffect": "shootHeal",
+        "smokeEffect": "hitLaser",
+        "hitEffect": "hitLaser",
+        "despawnEffect": "hitLaser",
+        "frontColor": "ffffff",
+        "backColor": "98ffa9",
+        "trailColor": "98ffa9"
+      },
+      "shootSound": "shootMissilePlasmaShort"
     }
   ]
 }

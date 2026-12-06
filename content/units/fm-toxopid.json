@@ -47,8 +47,14 @@
         "serrationSpaceOffset": 60,
         "serrationFadeOffset": 0,
         "serrations": 10,
-        "serrationWidth": 6
-      }
+        "serrationWidth": 6,
+        "fromColor": "bf92f9",
+        "toColor": "6d56bf",
+        "shootEffect": "sparkShoot",
+        "smokeEffect": "sparkShoot"
+      },
+      "ejectEffect": "casing1",
+      "shootSound": "shootToxopidShotgun"
     },
     {
       "name": "toxopid-cannon",
@@ -97,9 +103,30 @@
           "lightningLength": 5,
           "hitShake": 5,
           "status": "sapped",
-          "statusDuration": 600
-        }
-      }
+          "statusDuration": 600,
+          "despawnSound": "explosionArtilleryShock",
+          "hitEffect": "sapExplosion",
+          "backColor": "6d56bf",
+          "frontColor": "bf92f9",
+          "lightningColor": "bf92f9",
+          "smokeEffect": "shootBigSmoke2",
+          "lightRadius": 30,
+          "lightColor": "665c9f",
+          "lightOpacity": 0.5
+        },
+        "despawnSound": "explosionArtilleryShockBig",
+        "hitEffect": "sapExplosion",
+        "backColor": "6d56bf",
+        "frontColor": "bf92f9",
+        "lightningColor": "bf92f9",
+        "smokeEffect": "shootBigSmoke2",
+        "lightRadius": 40,
+        "lightColor": "665c9f",
+        "lightOpacity": 0.6
+      },
+      "ejectEffect": "casing3",
+      "shootSound": "shootArtillerySapBig"
     }
-  ]
+  ],
+  "stepSound": "walkerStep"
 }

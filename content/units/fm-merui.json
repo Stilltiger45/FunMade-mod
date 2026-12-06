@@ -48,8 +48,19 @@
         "splashDamage": 30,
         "splashDamageRadius": 19,
         "shrinkX": 0.6,
-        "shrinkY": 0.2
-      }
+        "shrinkY": 0.2,
+        "shootEffect": "shootSmallColor",
+        "backColor": "8ca9e8",
+        "hitColor": "8ca9e8",
+        "frontColor": "ffffff",
+        "trailLength": 27,
+        "trailWidth": 2.5,
+        "hitEffect": "hitSquaresColor",
+        "despawnEffect": "hitSquaresColor"
+      },
+      "shootSound": "shootMerui",
+      "heatColor": "ab3400"
     }
-  ]
+  ],
+  "stepSound": "walkerStepTiny"
 }

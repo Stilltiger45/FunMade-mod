@@ -28,8 +28,14 @@
         "collidesTiles": true,
         "splashDamage": 80,
         "splashDamageRadius": 35,
-        "knockback": 0.8
-      }
+        "knockback": 0.8,
+        "hitEffect": "blastExplosion",
+        "backColor": "f9c27a",
+        "frontColor": "fff8e8"
+      },
+      "ejectEffect": "casing2",
+      "shootSound": "shootArtillery"
     }
-  ]
+  ],
+  "stepSound": "mechStepSmall"
 }

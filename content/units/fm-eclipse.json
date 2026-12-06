@@ -35,8 +35,14 @@
         "sideWidth": 1.5,
         "sideLength": 80,
         "width": 25,
-        "length": 230
-      }
+        "length": 230,
+        "shootEffect": "shockwave",
+        "colors": [
+          "ec7458aa",
+          "ff9c5a"
+        ]
+      },
+      "shootSound": "shootEclipse"
     },
     {
       "name": "large-artillery",
@@ -59,7 +65,8 @@
         "lifetime": 47,
         "status": "blasted",
         "statusDuration": 60
-      }
+      },
+      "shootSound": "shootCyclone"
     },
     {
       "name": "large-artillery",
@@ -82,7 +89,10 @@
         "lifetime": 47,
         "status": "blasted",
         "statusDuration": 60
-      }
+      },
+      "ejectEffect": "casing1",
+      "shootSound": "shootCyclone"
     }
-  ]
+  ],
+  "loopSound": "loopHover"
 }

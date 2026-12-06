@@ -40,9 +40,16 @@
           "pierceCap": 3,
           "lifetime": 20,
           "splashDamage": 15,
-          "splashDamageRadius": 10
-        }
-      }
+          "splashDamageRadius": 10,
+          "hitEffect": "flakExplosion"
+        },
+        "shootEffect": "shootBig",
+        "hitEffect": "blastExplosion",
+        "despawnSound": "explosion"
+      },
+      "ejectEffect": "casing4",
+      "shootSound": "shootReign"
     }
-  ]
+  ],
+  "stepSound": "mechStepHeavy"
 }

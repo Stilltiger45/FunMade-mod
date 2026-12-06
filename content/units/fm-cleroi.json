@@ -41,8 +41,23 @@
         "lifetime": 40,
         "splashDamage": 43,
         "splashDamageRadius": 30,
-        "ammoMultiplier": 2
-      }
+        "ammoMultiplier": 2,
+        "backColor": "8ca9e8",
+        "trailColor": "8ca9e8",
+        "hitColor": "8ca9e8",
+        "frontColor": "ffffff",
+        "trailWidth": 2,
+        "trailLength": 4,
+        "trailEffect": "missileTrail",
+        "despawnSound": "explosionCleroi",
+        "hitEffect": "hitBulletColor",
+        "despawnEffect": "hitBulletColor",
+        "shootEffect": "shootBigColor",
+        "smokeEffect": "shootSmokeSquare"
+      },
+      "shootSound": "shootCleroi",
+      "layerOffset": -0.002,
+      "heatColor": "ff0000"
     },
     {
       "name": "cleroi-point-defense",
@@ -56,8 +71,12 @@
       "bullet": {
         "type": "BulletType",
         "maxRange": 100,
-        "damage": 38
+        "damage": 38,
+        "shootSound": "shootLaser",
+        "shootEffect": "sparkShoot",
+        "hitEffect": "pointHit"
       }
     }
-  ]
+  ],
+  "stepSound": "walkerStepSmall"
 }

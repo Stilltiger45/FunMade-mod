@@ -68,9 +68,31 @@
           "lifetime": 10,
           "hitSize": 4,
           "splashDamage": 20,
-          "splashDamageRadius": 10
-        }
-      }
+          "splashDamageRadius": 10,
+          "hitColor": "feb380",
+          "backColor": "feb380",
+          "trailColor": "feb380",
+          "frontColor": "ffffff",
+          "trailWidth": 2.8,
+          "trailLength": 6,
+          "hitEffect": "blastExplosion",
+          "despawnEffect": "blastExplosion"
+        },
+        "shootEffect": "shootTitan",
+        "smokeEffect": "shootSmokeTitan",
+        "hitColor": "feb380",
+        "backColor": "feb380",
+        "trailColor": "feb380",
+        "frontColor": "ffffff",
+        "trailWidth": 3.1,
+        "trailLength": 8,
+        "hitEffect": "blastExplosion",
+        "despawnEffect": "blastExplosion",
+        "despawnSound": "explosionDull"
+      },
+      "shootSound": "shootTank",
+      "layerOffset": 0.0001,
+      "heatColor": "f9350f"
     },
     {
       "name": "vanquish-point-weapon",
@@ -90,8 +112,19 @@
         "height": 11,
         "shrinkY": 0,
         "shrinkX": 0.2,
-        "lifetime": 15
-      }
+        "lifetime": 15,
+        "shootEffect": "sparkShoot",
+        "smokeEffect": "shootBigSmoke",
+        "hitColor": "feb380",
+        "backColor": "feb380",
+        "trailColor": "feb380",
+        "frontColor": "ffffff",
+        "trailWidth": 2.5,
+        "trailLength": 5,
+        "hitEffect": "blastExplosion",
+        "despawnEffect": "hitBulletColor"
+      },
+      "shootSound": "shootStell"
     },
     {
       "name": "vanquish-point-weapon",

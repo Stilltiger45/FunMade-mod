@@ -56,8 +56,20 @@
           "splashDamage": 110,
           "splashDamageRadius": 25,
           "collidesAir": false
-        }
-      }
+        },
+        "shootEffect": "shootBig",
+        "smokeEffect": "shootBigSmoke2",
+        "hitColor": "6d56bf",
+        "backColor": "6d56bf",
+        "trailColor": "6d56bf",
+        "trailWidth": 3,
+        "trailLength": 12,
+        "hitEffect": "hitBulletColor",
+        "despawnEffect": "hitBulletColor"
+      },
+      "shootSound": "shootMissileSmall",
+      "layerOffset": -0.001
     }
-  ]
+  ],
+  "loopSound": "loopHover"
 }

@@ -78,9 +78,39 @@
           "height": 20,
           "collidesAir": false,
           "splashDamage": 35,
-          "splashDamageRadius": 30
-        }
-      }
+          "splashDamageRadius": 30,
+          "shootEffect": "shootBigColor",
+          "smokeEffect": "shootSmokeSquareBig",
+          "frontColor": "ffffff",
+          "lightColor": "8ca9e8",
+          "trailColor": "8ca9e8",
+          "hitColor": "8ca9e8",
+          "backColor": "8ca9e8",
+          "lightRadius": 40,
+          "lightOpacity": 0.7,
+          "trailWidth": 2.2,
+          "trailLength": 7,
+          "hitEffect": "blastExplosion",
+          "despawnEffect": "blastExplosion"
+        },
+        "shootEffect": "shootBigColor",
+        "smokeEffect": "shootSmokeSquareBig",
+        "frontColor": "ffffff",
+        "trailEffect": "artilleryTrail",
+        "lightColor": "8ca9e8",
+        "trailColor": "8ca9e8",
+        "hitColor": "8ca9e8",
+        "backColor": "8ca9e8",
+        "lightRadius": 40,
+        "lightOpacity": 0.7,
+        "trailWidth": 4.5,
+        "trailLength": 19,
+        "despawnSound": "explosionDull"
+      },
+      "shootSound": "shootCollaris",
+      "layerOffset": 0.02,
+      "heatColor": "ff0000"
     }
-  ]
+  ],
+  "stepSound": "walkerStep"
 }

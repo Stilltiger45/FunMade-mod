@@ -69,9 +69,31 @@
           "pierce": true,
           "pierceBuilding": true,
           "pierceCap": 3,
-          "drag": 0.01
-        }
-      }
+          "drag": 0.01,
+          "hitColor": "feb380",
+          "backColor": "feb380",
+          "trailColor": "feb380",
+          "frontColor": "ffffff",
+          "trailWidth": 1.7,
+          "trailLength": 3,
+          "despawnEffect": "hitBulletColor",
+          "hitEffect": "hitBulletColor"
+        },
+        "hitColor": "feb380",
+        "backColor": "feb380",
+        "trailColor": "feb380",
+        "frontColor": "ffffff",
+        "trailWidth": 2.8,
+        "trailLength": 8,
+        "hitEffect": "blastExplosion",
+        "despawnEffect": "blastExplosion",
+        "shootEffect": "shootTitan",
+        "smokeEffect": "shootSmokeTitan",
+        "trailEffect": "hitSquaresColor"
+      },
+      "shootSound": "explosionDull",
+      "layerOffset": 0.0001,
+      "heatColor": "f9350f"
     }
   ]
 }

@@ -27,8 +27,11 @@
         "status": "burning",
         "statusDuration": 300,
         "keepVelocity": false,
-        "hittable": false
-      }
+        "hittable": false,
+        "shootEffect": "shootSmallFlame",
+        "hitEffect": "hitFlameSmall"
+      },
+      "shootSound": "shootFlame"
     }
   ]
 }

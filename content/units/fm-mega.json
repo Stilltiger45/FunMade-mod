@@ -29,8 +29,11 @@
         "damage": 10,
         "lifetime": 35,
         "healPercent": 5.5,
-        "collidesTeam": true
-      }
+        "collidesTeam": true,
+        "backColor": "98ffa9",
+        "frontColor": "ffffff"
+      },
+      "shootSound": "shootLaser"
     },
     {
       "name": "heal-weapon-mount",
@@ -44,8 +47,11 @@
         "damage": 8,
         "lifetime": 35,
         "healPercent": 3,
-        "collidesTeam": true
-      }
+        "collidesTeam": true,
+        "backColor": "98ffa9",
+        "frontColor": "ffffff"
+      },
+      "shootSound": "shootLaser"
     }
   ]
 }

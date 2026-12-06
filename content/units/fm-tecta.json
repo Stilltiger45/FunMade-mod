@@ -69,8 +69,22 @@
         "splashDamage": 60,
         "splashDamageRadius": 30,
         "width": 10,
-        "height": 10
-      }
+        "height": 10,
+        "shootEffect": "shootBig2",
+        "smokeEffect": "shootSmokeTitan",
+        "frontColor": "ffffff",
+        "lightColor": "8ca9e8",
+        "trailColor": "8ca9e8",
+        "backColor": "8ca9e8",
+        "lightRadius": 40,
+        "lightOpacity": 0.7,
+        "trailWidth": 2.8,
+        "trailLength": 20,
+        "despawnSound": "explosionDull"
+      },
+      "shootSound": "shootMalign",
+      "heatColor": "ff0000"
     }
-  ]
+  ],
+  "stepSound": "walkerStep"
 }

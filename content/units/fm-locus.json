@@ -39,8 +39,14 @@
         "type": "RailBulletType",
         "length": 160,
         "damage": 48,
-        "pierceDamageFactor": 0.8
-      }
+        "pierceDamageFactor": 0.8,
+        "hitColor": "feb380",
+        "hitEffect": "hitBulletColor",
+        "smokeEffect": "colorSpark"
+      },
+      "shootSound": "shootLocus",
+      "layerOffset": 0.0001,
+      "heatColor": "f9350f"
     }
   ]
 }

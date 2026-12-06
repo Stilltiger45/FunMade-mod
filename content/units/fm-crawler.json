@@ -27,8 +27,11 @@
         "buildingDamageMultiplier": 0.68,
         "killShooter": true,
         "hittable": false,
-        "collidesAir": true
-      }
+        "collidesAir": true,
+        "hitEffect": "pulverize"
+      },
+      "shootSound": "explosionCrawler"
     }
-  ]
+  ],
+  "stepSound": "walkerStepTiny"
 }

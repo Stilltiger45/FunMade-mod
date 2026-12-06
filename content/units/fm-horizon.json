@@ -37,8 +37,11 @@
         "width": 10,
         "height": 14,
         "status": "blasted",
-        "statusDuration": 60
-      }
+        "statusDuration": 60,
+        "hitEffect": "flakExplosion"
+      },
+      "shootSound": "shootHorizon"
     }
-  ]
+  ],
+  "moveSound": "loopThruster"
 }

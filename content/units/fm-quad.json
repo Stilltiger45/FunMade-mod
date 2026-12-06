@@ -48,8 +48,16 @@
         "healPercent": 15,
         "splashDamage": 220,
         "splashDamageRadius": 80,
-        "damage": 154
-      }
+        "damage": 154,
+        "backColor": "98ffa9",
+        "frontColor": "ffffff",
+        "hitSound": "explosionQuad",
+        "hitShake": 4,
+        "despawnEffect": "greenBomb",
+        "hitEffect": "massiveExplosion"
+      },
+      "shootSound": "shootQuad"
     }
-  ]
+  ],
+  "loopSound": "loopHover"
 }

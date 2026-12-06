@@ -53,7 +53,8 @@
       "bullet": {
         "type": "BulletType",
         "maxRange": 60
-      }
+      },
+      "layerOffset": -0.001
     },
     {
       "type": "BuildWeapon",

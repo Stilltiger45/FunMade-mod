@@ -52,8 +52,20 @@
         "lightning": 8,
         "lightningDamage": 17,
         "lightningLength": 2,
-        "lightningLengthRand": 8
-      }
+        "lightningLengthRand": 8,
+        "shootEffect": "shootTitan",
+        "smokeEffect": "shootSmokeTitan",
+        "hitColor": "bf92f9",
+        "despawnSound": "explosionArtilleryShock",
+        "trailEffect": "missileTrail",
+        "backColor": "6d56bf",
+        "frontColor": "bf92f9",
+        "trailColor": "6d56bf",
+        "trailLength": 12,
+        "trailWidth": 2.2,
+        "lightningColor": "bf92f9"
+      },
+      "shootSound": "explosionObviate"
     }
   ]
 }

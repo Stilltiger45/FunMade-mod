@@ -46,9 +46,23 @@
           "height": 8,
           "lifetime": 14,
           "fragVelocityMax": 1,
-          "fragVelocityMin": 0.7
-        }
-      }
+          "fragVelocityMin": 0.7,
+          "frontColor": "ffffff",
+          "trailWidth": 1.2,
+          "trailLength": 4,
+          "hitEffect": "hitBulletColor",
+          "despawnEffect": "hitBulletColor"
+        },
+        "shootEffect": "sparkShoot",
+        "smokeEffect": "shootBigSmoke",
+        "frontColor": "ffffff",
+        "trailWidth": 1.5,
+        "trailLength": 5,
+        "hitEffect": "hitSquaresColor",
+        "despawnEffect": "hitSquaresColor"
+      },
+      "shootSound": "shootAvert",
+      "layerOffset": -0.01
     }
   ]
 }

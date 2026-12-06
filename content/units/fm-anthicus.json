@@ -53,8 +53,14 @@
         "width": 8,
         "height": 8,
         "collidesAir": false,
-        "homingPower": 0.05
-      }
+        "homingPower": 0.05,
+        "shootEffect": "shootBigColor",
+        "smokeEffect": "shootBigSmoke2"
+      },
+      "shootSound": "shootMissileLarge",
+      "layerOffset": 0.01,
+      "heatColor": "ff0000"
     }
-  ]
+  ],
+  "stepSound": "walkerStepSmall"
 }

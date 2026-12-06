@@ -35,7 +35,8 @@
         "width": 0.55,
         "lifetime": 30,
         "knockback": -1
-      }
+      },
+      "shootSound": "shootSap"
     },
     {
       "name": "spiroct-weapon",
@@ -51,7 +52,8 @@
         "width": 0.55,
         "lifetime": 30,
         "knockback": -1
-      }
+      },
+      "shootSound": "shootSap"
     },
     {
       "name": "spiroct-weapon",
@@ -67,7 +69,8 @@
         "width": 0.55,
         "lifetime": 30,
         "knockback": -1
-      }
+      },
+      "shootSound": "shootSap"
     },
     {
       "name": "large-purple-mount",
@@ -95,8 +98,17 @@
         "lightning": 3,
         "lightningLength": 10,
         "status": "sapped",
-        "statusDuration": 600
-      }
+        "statusDuration": 600,
+        "hitEffect": "sapExplosion",
+        "despawnSound": "explosionArtilleryShock",
+        "backColor": "6d56bf",
+        "frontColor": "bf92f9",
+        "lightningColor": "bf92f9",
+        "smokeEffect": "shootBigSmoke2"
+      },
+      "ejectEffect": "casing1",
+      "shootSound": "shootArtillerySap"
     }
-  ]
+  ],
+  "stepSound": "walkerStep"
 }

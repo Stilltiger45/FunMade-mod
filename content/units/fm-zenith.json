@@ -42,8 +42,14 @@
         "splashDamage": 15,
         "lifetime": 50,
         "weaveScale": 6,
-        "weaveMag": 1
-      }
+        "weaveMag": 1,
+        "trailColor": "d06b53",
+        "backColor": "d06b53",
+        "frontColor": "ffa665",
+        "hitEffect": "blastExplosion",
+        "despawnEffect": "blastExplosion"
+      },
+      "shootSound": "shootMissileLong"
     }
   ]
 }

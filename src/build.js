@@ -13,6 +13,7 @@ import { fileURLToPath } from "node:url";
 import path from "node:path";
 
 import { units } from "./units/index.js";
+import visuals from "./visuals.js";
 
 const MOD_NAME = "funmade-mod";
 // Имена файлов контента и спрайтов НЕ должны совпадать с ванильными: иначе
@@ -24,6 +25,47 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const at = (...p) => path.join(root, ...p);
 
 const META = new Set(["id", "displayName", "description", "descriptionRu"]);
+// Ключи, которые нельзя копировать из visuals.js: имя оружия и вложенные снаряды
+// (фрагмент/интервальная пуля) обрабатываются отдельно, иначе в JSON попал бы
+// объект без type.
+const SKIP_MERGE = new Set(["name", "fragBullet", "intervalBullet"]);
+
+// Дописывает поля, которых нет в описании юнита. Уже заданные значения
+// (reload, damage, our geometry) не перетираются.
+function mergeMissing(target, extra) {
+  for (const [key, value] of Object.entries(extra ?? {})) {
+    if (SKIP_MERGE.has(key)) continue;
+    if (target[key] === undefined) target[key] = value;
+  }
+}
+
+// Подмешивает эффекты/звуки/цвета из src/visuals.js.
+// Спрайт снаряда всегда берётся из оригинала: в src/units/*.js он часто
+// заменён на "missile-large" как заглушка.
+function applyVisuals(content, vis) {
+  if (!vis) return;
+  mergeMissing(content, vis.unit);
+
+  const byName = new Map();
+  for (const w of vis.weapons ?? []) {
+    if (w.weapon?.name) byName.set(w.weapon.name, w);
+  }
+
+  (content.weapons ?? []).forEach((weapon, index) => {
+    const entry = (weapon.name && byName.get(weapon.name)) || (vis.weapons ?? [])[index];
+    if (!entry) return;
+
+    mergeMissing(weapon, entry.weapon);
+    if (!weapon.bullet || !entry.bullet) return;
+
+    if (entry.bullet.sprite) weapon.bullet.sprite = entry.bullet.sprite;
+    mergeMissing(weapon.bullet, entry.bullet);
+
+    if (weapon.bullet.fragBullet && entry.bullet.fragBullet) {
+      mergeMissing(weapon.bullet.fragBullet, entry.bullet.fragBullet);
+    }
+  });
+}
 
 async function main() {
   // Удаляем старые сгенерированные файлы, иначе переименованный/удалённый юнит
@@ -43,6 +85,8 @@ async function main() {
     if (!id) throw new Error(`Юнит без id: ${JSON.stringify(unit).slice(0, 80)}`);
     if (ids.has(id)) throw new Error(`Повторяющийся id юнита: ${id}`);
     ids.add(id);
+
+    applyVisuals(content, visuals[id]);
 
     const contentId = ID_PREFIX + id;
 

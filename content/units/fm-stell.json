@@ -37,8 +37,21 @@
         "width": 5,
         "height": 7,
         "lifetime": 40,
-        "hitSize": 4
-      }
+        "hitSize": 4,
+        "smokeEffect": "shootBigSmoke",
+        "shootEffect": "shootBigColor",
+        "hitColor": "feb380",
+        "backColor": "feb380",
+        "trailColor": "feb380",
+        "frontColor": "ffffff",
+        "trailWidth": 1.7,
+        "trailLength": 5,
+        "despawnEffect": "hitBulletColor",
+        "hitEffect": "hitBulletColor"
+      },
+      "shootSound": "shootStell",
+      "layerOffset": 0.0001,
+      "heatColor": "f9350f"
     }
   ]
 }
