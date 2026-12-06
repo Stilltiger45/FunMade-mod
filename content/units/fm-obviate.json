@@ -106,5 +106,42 @@
       "radius": 3.1,
       "rotation": 225
     }
+  ],
+  "parts": [
+    {
+      "type": "RegionPart",
+      "suffix": "-blade",
+      "mirror": true,
+      "moveRot": -10,
+      "moveX": -1,
+      "progress": "warmup",
+      "moves": [
+        {
+          "progress": "reload",
+          "x": 2,
+          "y": 1,
+          "rot": -5
+        }
+      ],
+      "children": [
+        {
+          "type": "RegionPart",
+          "suffix": "-side",
+          "mirror": true,
+          "under": true,
+          "progress": "warmup",
+          "moveX": 2,
+          "moveY": -2,
+          "moves": [
+            {
+              "progress": "reload",
+              "x": -2,
+              "y": 2,
+              "rot": 0
+            }
+          ]
+        }
+      ]
+    }
   ]
 }

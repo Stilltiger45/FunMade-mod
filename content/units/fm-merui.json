@@ -55,6 +55,7 @@
         "frontColor": "ffffff",
         "trailLength": 27,
         "trailWidth": 2.5,
+        "trailColor": "8ca9e8",
         "hitEffect": [
           "hitSquaresColor",
           {

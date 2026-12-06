@@ -14,6 +14,7 @@ import path from "node:path";
 
 import { units } from "./units/index.js";
 import visuals from "./visuals.js";
+import { unitParts, weaponParts } from "./parts.js";
 
 const MOD_NAME = "funmade-mod";
 // Имена файлов контента и спрайтов НЕ должны совпадать с ванильными: иначе
@@ -87,6 +88,17 @@ async function main() {
     ids.add(id);
 
     applyVisuals(content, visuals[id]);
+
+    // Детали (parts) нельзя взять из visuals.js: анимация деталей в JSON — это
+    // объект PartProgress с цепочкой операций, поэтому они описаны вручную
+    // в src/parts.js (перенос из UnitTypes.java v160.8).
+    if (unitParts[id]?.length) {
+      content.parts = [...(content.parts ?? []), ...unitParts[id]];
+    }
+    for (const weapon of content.weapons ?? []) {
+      const parts = weaponParts[weapon.name];
+      if (parts?.length) weapon.parts = [...(weapon.parts ?? []), ...parts];
+    }
 
     const contentId = ID_PREFIX + id;
 

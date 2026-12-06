@@ -45,5 +45,47 @@
         }
       }
     }
+  ],
+  "parts": [
+    {
+      "type": "ShapePart",
+      "circle": true,
+      "y": -0.25,
+      "radius": 1.5,
+      "color": "a393fe",
+      "colorTo": "ffffff",
+      "progress": {
+        "type": "life",
+        "operations": [
+          {
+            "op": "curve",
+            "interp": "pow5In"
+          }
+        ]
+      }
+    },
+    {
+      "type": "RegionPart",
+      "suffix": "-fin",
+      "mirror": true,
+      "x": 0.75,
+      "y": -1.5,
+      "moveY": 1.5,
+      "moveRot": 32,
+      "rotation": -6,
+      "progress": {
+        "type": "life",
+        "operations": [
+          {
+            "op": "mul",
+            "amount": 3
+          },
+          {
+            "op": "curve",
+            "interp": "pow5In"
+          }
+        ]
+      }
+    }
   ]
 }

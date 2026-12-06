@@ -85,6 +85,8 @@
           "type": "ExplosionEffect",
           "lifetime": 20,
           "waveStroke": 2,
+          "waveColor": "8ca9e8",
+          "sparkColor": "8ca9e8",
           "waveRad": 12,
           "smokeSize": 0,
           "smokeSizeBase": 0,

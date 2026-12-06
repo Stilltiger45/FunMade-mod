@@ -40,5 +40,28 @@
         ]
       }
     }
+  ],
+  "parts": [
+    {
+      "type": "FlarePart",
+      "radius": 0,
+      "radiusTo": 35,
+      "stroke": 3,
+      "rotation": 45,
+      "y": -5,
+      "followRotation": true,
+      "progress": {
+        "type": "life",
+        "operations": [
+          {
+            "op": "slope"
+          },
+          {
+            "op": "curve",
+            "interp": "pow2In"
+          }
+        ]
+      }
+    }
   ]
 }

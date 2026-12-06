@@ -64,8 +64,138 @@
       },
       "shootSound": "shootMissileLarge",
       "layerOffset": 0.01,
-      "heatColor": "ff0000"
+      "heatColor": "ff0000",
+      "parts": [
+        {
+          "type": "RegionPart",
+          "suffix": "-blade",
+          "mirror": true,
+          "moveRot": -25,
+          "under": true,
+          "heatColor": "ff0000",
+          "moves": [
+            {
+              "progress": "reload",
+              "x": 1,
+              "y": 0,
+              "rot": 0
+            }
+          ]
+        },
+        {
+          "type": "RegionPart",
+          "suffix": "-blade",
+          "mirror": true,
+          "moveRot": -50,
+          "moveY": -2,
+          "under": true,
+          "heatColor": "ff0000",
+          "moves": [
+            {
+              "progress": {
+                "type": "reload",
+                "operations": [
+                  {
+                    "op": "shorten",
+                    "amount": 0.5
+                  }
+                ]
+              },
+              "x": 1,
+              "y": 0,
+              "rot": -15
+            }
+          ]
+        }
+      ]
     }
   ],
-  "stepSound": "walkerStepSmall"
+  "stepSound": "walkerStepSmall",
+  "parts": [
+    {
+      "type": "RegionPart",
+      "suffix": "-blade",
+      "mirror": true,
+      "x": 2,
+      "layerOffset": -0.01,
+      "heatLayerOffset": 0.005,
+      "moveX": 6,
+      "moveY": 8,
+      "moveRot": 40,
+      "heatColor": "8ca9e8",
+      "progress": "warmup",
+      "heatProgress": {
+        "type": "time",
+        "operations": [
+          {
+            "op": "absin",
+            "scl": 7,
+            "mag": 1
+          }
+        ]
+      }
+    },
+    {
+      "type": "RegionPart",
+      "suffix": "-blade",
+      "mirror": true,
+      "x": 2,
+      "layerOffset": -0.01,
+      "heatLayerOffset": 0.005,
+      "moveX": 7.9,
+      "moveY": 4,
+      "moveRot": 15,
+      "heatColor": "8ca9e8",
+      "progress": {
+        "type": "warmup",
+        "operations": [
+          {
+            "op": "delay",
+            "amount": 0.2
+          }
+        ]
+      },
+      "heatProgress": {
+        "type": "time",
+        "operations": [
+          {
+            "op": "absin",
+            "scl": 7,
+            "mag": 1
+          }
+        ]
+      }
+    },
+    {
+      "type": "RegionPart",
+      "suffix": "-blade",
+      "mirror": true,
+      "x": 2,
+      "layerOffset": -0.01,
+      "heatLayerOffset": 0.005,
+      "moveX": 9.8,
+      "moveY": 0,
+      "moveRot": -10,
+      "heatColor": "8ca9e8",
+      "progress": {
+        "type": "warmup",
+        "operations": [
+          {
+            "op": "delay",
+            "amount": 0.4
+          }
+        ]
+      },
+      "heatProgress": {
+        "type": "time",
+        "operations": [
+          {
+            "op": "absin",
+            "scl": 7,
+            "mag": 1
+          }
+        ]
+      }
+    }
+  ]
 }

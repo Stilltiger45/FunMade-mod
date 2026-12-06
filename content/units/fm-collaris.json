@@ -95,6 +95,8 @@
               "type": "ExplosionEffect",
               "lifetime": 30,
               "waveStroke": 2,
+              "waveColor": "8ca9e8",
+              "sparkColor": "8ca9e8",
               "waveRad": 5,
               "smokeSize": 0,
               "smokeSizeBase": 0,
@@ -110,6 +112,8 @@
               "type": "ExplosionEffect",
               "lifetime": 30,
               "waveStroke": 2,
+              "waveColor": "8ca9e8",
+              "sparkColor": "8ca9e8",
               "waveRad": 5,
               "smokeSize": 0,
               "smokeSizeBase": 0,
@@ -141,6 +145,8 @@
           "type": "ExplosionEffect",
           "lifetime": 50,
           "waveStroke": 5,
+          "waveColor": "8ca9e8",
+          "sparkColor": "8ca9e8",
           "waveRad": 45,
           "smokeSize": 0,
           "smokeSizeBase": 0,
@@ -153,6 +159,8 @@
           "type": "ExplosionEffect",
           "lifetime": 50,
           "waveStroke": 5,
+          "waveColor": "8ca9e8",
+          "sparkColor": "8ca9e8",
           "waveRad": 45,
           "smokeSize": 0,
           "smokeSizeBase": 0,
@@ -164,7 +172,319 @@
       },
       "shootSound": "shootCollaris",
       "layerOffset": 0.02,
-      "heatColor": "ff0000"
+      "heatColor": "ff0000",
+      "parts": [
+        {
+          "type": "RegionPart",
+          "suffix": "-blade",
+          "under": true,
+          "layerOffset": -0.001,
+          "heatColor": "8ca9e8",
+          "heatProgress": {
+            "type": "heat",
+            "operations": [
+              {
+                "op": "add",
+                "amount": 0.2
+              },
+              {
+                "op": "min",
+                "other": "warmup"
+              }
+            ]
+          },
+          "progress": {
+            "type": "warmup",
+            "operations": [
+              {
+                "op": "blend",
+                "other": "reload",
+                "amount": 0.1
+              }
+            ]
+          },
+          "x": 3.375,
+          "y": 2.5,
+          "moveY": 1,
+          "moveX": 0,
+          "moveRot": -45,
+          "moves": [
+            {
+              "progress": {
+                "type": "reload",
+                "operations": [
+                  {
+                    "op": "inv"
+                  },
+                  {
+                    "op": "mul",
+                    "amount": 1.8
+                  },
+                  {
+                    "op": "inv"
+                  },
+                  {
+                    "op": "curve",
+                    "offset": 0,
+                    "duration": 0.2
+                  }
+                ]
+              },
+              "x": 0,
+              "y": 0,
+              "rot": 36
+            }
+          ]
+        },
+        {
+          "type": "RegionPart",
+          "suffix": "-blade",
+          "under": true,
+          "layerOffset": -0.001,
+          "heatColor": "8ca9e8",
+          "heatProgress": {
+            "type": "heat",
+            "operations": [
+              {
+                "op": "add",
+                "amount": 0.2
+              },
+              {
+                "op": "min",
+                "other": "warmup"
+              }
+            ]
+          },
+          "progress": {
+            "type": "warmup",
+            "operations": [
+              {
+                "op": "blend",
+                "other": "reload",
+                "amount": 0.1
+              }
+            ]
+          },
+          "x": 3.375,
+          "y": 0.5,
+          "moveY": 0,
+          "moveX": 0.3,
+          "moveRot": -62,
+          "moves": [
+            {
+              "progress": {
+                "type": "reload",
+                "operations": [
+                  {
+                    "op": "inv"
+                  },
+                  {
+                    "op": "mul",
+                    "amount": 1.8
+                  },
+                  {
+                    "op": "inv"
+                  },
+                  {
+                    "op": "curve",
+                    "offset": 0.2,
+                    "duration": 0.2
+                  }
+                ]
+              },
+              "x": 0,
+              "y": 0,
+              "rot": 36
+            }
+          ]
+        },
+        {
+          "type": "RegionPart",
+          "suffix": "-blade",
+          "under": true,
+          "layerOffset": -0.001,
+          "heatColor": "8ca9e8",
+          "heatProgress": {
+            "type": "heat",
+            "operations": [
+              {
+                "op": "add",
+                "amount": 0.2
+              },
+              {
+                "op": "min",
+                "other": "warmup"
+              }
+            ]
+          },
+          "progress": {
+            "type": "warmup",
+            "operations": [
+              {
+                "op": "blend",
+                "other": "reload",
+                "amount": 0.1
+              }
+            ]
+          },
+          "x": 3.375,
+          "y": -1.5,
+          "moveY": -1,
+          "moveX": 0.6,
+          "moveRot": -79,
+          "moves": [
+            {
+              "progress": {
+                "type": "reload",
+                "operations": [
+                  {
+                    "op": "inv"
+                  },
+                  {
+                    "op": "mul",
+                    "amount": 1.8
+                  },
+                  {
+                    "op": "inv"
+                  },
+                  {
+                    "op": "curve",
+                    "offset": 0.4,
+                    "duration": 0.2
+                  }
+                ]
+              },
+              "x": 0,
+              "y": 0,
+              "rot": 36
+            }
+          ]
+        },
+        {
+          "type": "RegionPart",
+          "suffix": "-blade",
+          "under": true,
+          "layerOffset": -0.001,
+          "heatColor": "8ca9e8",
+          "heatProgress": {
+            "type": "heat",
+            "operations": [
+              {
+                "op": "add",
+                "amount": 0.2
+              },
+              {
+                "op": "min",
+                "other": "warmup"
+              }
+            ]
+          },
+          "progress": {
+            "type": "warmup",
+            "operations": [
+              {
+                "op": "blend",
+                "other": "reload",
+                "amount": 0.1
+              }
+            ]
+          },
+          "x": 3.375,
+          "y": -3.5,
+          "moveY": -2,
+          "moveX": 0.8999999999999999,
+          "moveRot": -96,
+          "moves": [
+            {
+              "progress": {
+                "type": "reload",
+                "operations": [
+                  {
+                    "op": "inv"
+                  },
+                  {
+                    "op": "mul",
+                    "amount": 1.8
+                  },
+                  {
+                    "op": "inv"
+                  },
+                  {
+                    "op": "curve",
+                    "offset": 0.6,
+                    "duration": 0.2
+                  }
+                ]
+              },
+              "x": 0,
+              "y": 0,
+              "rot": 36
+            }
+          ]
+        },
+        {
+          "type": "RegionPart",
+          "suffix": "-blade",
+          "under": true,
+          "layerOffset": -0.001,
+          "heatColor": "8ca9e8",
+          "heatProgress": {
+            "type": "heat",
+            "operations": [
+              {
+                "op": "add",
+                "amount": 0.2
+              },
+              {
+                "op": "min",
+                "other": "warmup"
+              }
+            ]
+          },
+          "progress": {
+            "type": "warmup",
+            "operations": [
+              {
+                "op": "blend",
+                "other": "reload",
+                "amount": 0.1
+              }
+            ]
+          },
+          "x": 3.375,
+          "y": -5.5,
+          "moveY": -3,
+          "moveX": 1.2,
+          "moveRot": -113,
+          "moves": [
+            {
+              "progress": {
+                "type": "reload",
+                "operations": [
+                  {
+                    "op": "inv"
+                  },
+                  {
+                    "op": "mul",
+                    "amount": 1.8
+                  },
+                  {
+                    "op": "inv"
+                  },
+                  {
+                    "op": "curve",
+                    "offset": 0.8,
+                    "duration": 0.2
+                  }
+                ]
+              },
+              "x": 0,
+              "y": 0,
+              "rot": 36
+            }
+          ]
+        }
+      ]
     }
   ],
   "stepSound": "walkerStep"

@@ -96,5 +96,162 @@
       }
     }
   ],
-  "stepSound": "walkerStepSmall"
+  "stepSound": "walkerStepSmall",
+  "parts": [
+    {
+      "type": "RegionPart",
+      "suffix": "-spine",
+      "mirror": true,
+      "layerOffset": -0.001,
+      "y": 5.25,
+      "moveX": 5.25,
+      "moveRot": 10,
+      "progress": {
+        "type": "reload",
+        "operations": [
+          {
+            "op": "inv"
+          },
+          {
+            "op": "mul",
+            "amount": 1.3
+          },
+          {
+            "op": "add",
+            "amount": 0.1
+          },
+          {
+            "op": "sustain",
+            "offset": 0,
+            "grow": 0.14,
+            "sustain": 0.14
+          }
+        ]
+      }
+    },
+    {
+      "type": "RegionPart",
+      "suffix": "-spine",
+      "mirror": true,
+      "layerOffset": -0.001,
+      "y": 2.4375,
+      "moveX": 5.875,
+      "moveRot": -4,
+      "progress": {
+        "type": "reload",
+        "operations": [
+          {
+            "op": "inv"
+          },
+          {
+            "op": "mul",
+            "amount": 1.3
+          },
+          {
+            "op": "add",
+            "amount": 0.1
+          },
+          {
+            "op": "sustain",
+            "offset": 0.085,
+            "grow": 0.14,
+            "sustain": 0.14
+          }
+        ]
+      }
+    },
+    {
+      "type": "RegionPart",
+      "suffix": "-spine",
+      "mirror": true,
+      "layerOffset": -0.001,
+      "y": -0.375,
+      "moveX": 6.5,
+      "moveRot": -18,
+      "progress": {
+        "type": "reload",
+        "operations": [
+          {
+            "op": "inv"
+          },
+          {
+            "op": "mul",
+            "amount": 1.3
+          },
+          {
+            "op": "add",
+            "amount": 0.1
+          },
+          {
+            "op": "sustain",
+            "offset": 0.17,
+            "grow": 0.14,
+            "sustain": 0.14
+          }
+        ]
+      }
+    },
+    {
+      "type": "RegionPart",
+      "suffix": "-spine",
+      "mirror": true,
+      "layerOffset": -0.001,
+      "y": -3.1875,
+      "moveX": 5.875,
+      "moveRot": -32,
+      "progress": {
+        "type": "reload",
+        "operations": [
+          {
+            "op": "inv"
+          },
+          {
+            "op": "mul",
+            "amount": 1.3
+          },
+          {
+            "op": "add",
+            "amount": 0.1
+          },
+          {
+            "op": "sustain",
+            "offset": 0.255,
+            "grow": 0.14,
+            "sustain": 0.14
+          }
+        ]
+      }
+    },
+    {
+      "type": "RegionPart",
+      "suffix": "-spine",
+      "mirror": true,
+      "layerOffset": -0.001,
+      "y": -6,
+      "moveX": 5.25,
+      "moveRot": -46,
+      "progress": {
+        "type": "reload",
+        "operations": [
+          {
+            "op": "inv"
+          },
+          {
+            "op": "mul",
+            "amount": 1.3
+          },
+          {
+            "op": "add",
+            "amount": 0.1
+          },
+          {
+            "op": "sustain",
+            "offset": 0.34,
+            "grow": 0.14,
+            "sustain": 0.14
+          }
+        ]
+      }
+    }
+  ]
 }

@@ -53,10 +53,36 @@
         "collidesAir": false,
         "spawnUnit": "fm-disrupt-missile",
         "shootEffect": "sparkShoot",
-        "smokeEffect": "shootSmokeTitan"
+        "smokeEffect": "shootSmokeTitan",
+        "hitColor": "a393fe"
       },
       "shootSound": "shootMissileLarge",
-      "layerOffset": -20
+      "layerOffset": -20,
+      "parts": [
+        {
+          "type": "RegionPart",
+          "suffix": "-blade",
+          "mirror": true,
+          "under": true,
+          "x": 1.25,
+          "y": 0,
+          "moveRot": -33,
+          "moveY": -1,
+          "moveX": -1,
+          "heatColor": "9c50ff",
+          "progress": {
+            "type": "warmup",
+            "operations": [
+              {
+                "op": "blend",
+                "other": "reload",
+                "amount": 0.15
+              }
+            ]
+          },
+          "heatProgress": "warmup"
+        }
+      ]
     }
   ],
   "loopSound": "loopHover",
