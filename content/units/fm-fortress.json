@@ -1,0 +1,35 @@
+{
+  "type": "mech",
+  "speed": 0.43,
+  "hitSize": 13,
+  "rotateSpeed": 3,
+  "targetAir": false,
+  "health": 900,
+  "armor": 9,
+  "weapons": [
+    {
+      "name": "artillery",
+      "top": false,
+      "x": 9,
+      "y": 1,
+      "reload": 60,
+      "recoil": 4,
+      "shake": 2,
+      "bullet": {
+        "type": "ArtilleryBulletType",
+        "sprite": "shell",
+        "speed": 2,
+        "damage": 20,
+        "lifetime": 102.5,
+        "maxRange": 240,
+        "width": 14,
+        "height": 14,
+        "collides": true,
+        "collidesTiles": true,
+        "splashDamage": 80,
+        "splashDamageRadius": 35,
+        "knockback": 0.8
+      }
+    }
+  ]
+}

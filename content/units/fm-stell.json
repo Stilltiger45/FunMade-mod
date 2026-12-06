@@ -1,0 +1,44 @@
+{
+  "template": "TankUnitType",
+  "type": "tank",
+  "hitSize": 12,
+  "treadPullOffset": 3,
+  "speed": 0.75,
+  "rotateSpeed": 3.5,
+  "health": 850,
+  "armor": 6,
+  "itemCapacity": 0,
+  "floorMultiplier": 0.95,
+  "treadRects": [
+    [
+      -20,
+      -25,
+      14,
+      51
+    ]
+  ],
+  "weapons": [
+    {
+      "name": "stell-weapon",
+      "reload": 50,
+      "shootY": 4.5,
+      "recoil": 1,
+      "rotate": true,
+      "rotateSpeed": 2.2,
+      "mirror": false,
+      "x": 0,
+      "y": -0.75,
+      "cooldownTime": 30,
+      "bullet": {
+        "type": "BasicBulletType",
+        "sprite": "missile-large",
+        "speed": 4,
+        "damage": 40,
+        "width": 5,
+        "height": 7,
+        "lifetime": 40,
+        "hitSize": 4
+      }
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "type": "mech",
+  "speed": 0.5,
+  "hitSize": 10,
+  "health": 550,
+  "armor": 4,
+  "immunities": [
+    "burning"
+  ],
+  "weapons": [
+    {
+      "name": "flamethrower",
+      "top": false,
+      "shootY": 2,
+      "reload": 22,
+      "recoil": 1,
+      "bullet": {
+        "type": "BulletType",
+        "speed": 4.2,
+        "damage": 74,
+        "ammoMultiplier": 3,
+        "hitSize": 7,
+        "lifetime": 13,
+        "pierce": true,
+        "pierceBuilding": true,
+        "pierceCap": 2,
+        "status": "burning",
+        "statusDuration": 300,
+        "keepVelocity": false,
+        "hittable": false
+      }
+    }
+  ]
+}

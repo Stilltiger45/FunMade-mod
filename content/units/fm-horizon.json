@@ -1,0 +1,44 @@
+{
+  "type": "flying",
+  "flying": true,
+  "health": 340,
+  "speed": 1.65,
+  "accel": 0.08,
+  "drag": 0.03,
+  "hitSize": 11,
+  "targetAir": false,
+  "engineOffset": 7.8,
+  "range": 140,
+  "faceTarget": false,
+  "autoDropBombs": true,
+  "armor": 3,
+  "itemCapacity": 0,
+  "circleTarget": true,
+  "omniMovement": false,
+  "rotateSpeed": 4.5,
+  "circleTargetRadius": 40,
+  "targetFlags": [
+    "factory"
+  ],
+  "weapons": [
+    {
+      "minShootVelocity": 1,
+      "x": 3,
+      "shootY": 0,
+      "reload": 12,
+      "shootCone": 180,
+      "inaccuracy": 15,
+      "ignoreRotation": true,
+      "bullet": {
+        "type": "BombBulletType",
+        "speed": 27,
+        "splashDamage": 25,
+        "damage": 12.5,
+        "width": 10,
+        "height": 14,
+        "status": "blasted",
+        "statusDuration": 60
+      }
+    }
+  ]
+}

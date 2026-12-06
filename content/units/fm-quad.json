@@ -1,0 +1,55 @@
+{
+  "type": "payload",
+  "armor": 10,
+  "health": 6000,
+  "speed": 1.2,
+  "rotateSpeed": 2,
+  "accel": 0.05,
+  "drag": 0.017,
+  "flying": true,
+  "autoDropBombs": true,
+  "circleTarget": true,
+  "engineOffset": 13,
+  "engineSize": 7,
+  "faceTarget": false,
+  "hitSize": 36,
+  "payloadCapacity": 576,
+  "buildSpeed": 2.5,
+  "buildBeamOffset": 23,
+  "range": 140,
+  "targetAir": false,
+  "targetFlags": [
+    "battery",
+    "factory"
+  ],
+  "weapons": [
+    {
+      "x": 0,
+      "y": 0,
+      "mirror": false,
+      "reload": 55,
+      "minShootVelocity": 0.01,
+      "ignoreRotation": true,
+      "shootCone": 180,
+      "bullet": {
+        "type": "BasicBulletType",
+        "sprite": "large-bomb",
+        "width": 30,
+        "height": 30,
+        "maxRange": 30,
+        "collidesAir": false,
+        "collides": false,
+        "lifetime": 70,
+        "keepVelocity": false,
+        "spin": 2,
+        "shrinkX": 0.7,
+        "shrinkY": 0.7,
+        "speed": 0,
+        "healPercent": 15,
+        "splashDamage": 220,
+        "splashDamageRadius": 80,
+        "damage": 154
+      }
+    }
+  ]
+}

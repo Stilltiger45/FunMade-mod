@@ -1,0 +1,63 @@
+{
+  "template": "ErekirUnitType",
+  "type": "legs",
+  "speed": 0.6,
+  "drag": 0.1,
+  "hitSize": 14,
+  "rotateSpeed": 3,
+  "health": 1100,
+  "armor": 5,
+  "stepShake": 0,
+  "legCount": 4,
+  "legLength": 14,
+  "lockLegBase": true,
+  "legContinuousMove": true,
+  "legExtension": -3,
+  "legBaseOffset": 5,
+  "legMaxLength": 1.1,
+  "legMinLength": 0.2,
+  "legLengthScl": 0.95,
+  "legForwardScl": 0.7,
+  "legMoveSpace": 1,
+  "hovering": true,
+  "shadowElevation": 0.2,
+  "weapons": [
+    {
+      "name": "cleroi-weapon",
+      "x": 3.5,
+      "y": 8.25,
+      "reload": 33,
+      "alternate": false,
+      "cooldownTime": 25,
+      "smoothReloadSpeed": 0.15,
+      "recoil": 2,
+      "shake": 1,
+      "bullet": {
+        "type": "BasicBulletType",
+        "speed": 3.5,
+        "damage": 30,
+        "width": 7.5,
+        "height": 10,
+        "lifetime": 40,
+        "splashDamage": 43,
+        "splashDamageRadius": 30,
+        "ammoMultiplier": 2
+      }
+    },
+    {
+      "name": "cleroi-point-defense",
+      "type": "PointDefenseWeapon",
+      "x": 4,
+      "y": -5,
+      "reload": 9,
+      "targetInterval": 9,
+      "targetSwitchInterval": 12,
+      "recoil": 0.5,
+      "bullet": {
+        "type": "BulletType",
+        "maxRange": 100,
+        "damage": 38
+      }
+    }
+  ]
+}

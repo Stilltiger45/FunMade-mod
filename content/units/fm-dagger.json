@@ -1,0 +1,22 @@
+{
+  "type": "mech",
+  "speed": 0.5,
+  "hitSize": 8,
+  "health": 150,
+  "weapons": [
+    {
+      "name": "large-weapon",
+      "x": 4,
+      "y": 2,
+      "reload": 13,
+      "bullet": {
+        "type": "BasicBulletType",
+        "speed": 2.5,
+        "damage": 9,
+        "width": 7,
+        "height": 9,
+        "lifetime": 60
+      }
+    }
+  ]
+}

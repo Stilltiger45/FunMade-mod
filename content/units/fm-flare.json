@@ -1,0 +1,42 @@
+{
+  "type": "flying",
+  "flying": true,
+  "speed": 2.7,
+  "accel": 0.08,
+  "drag": 0.04,
+  "health": 70,
+  "engineOffset": 5.75,
+  "hitSize": 9,
+  "itemCapacity": 10,
+  "circleTarget": true,
+  "omniMovement": false,
+  "rotateSpeed": 5,
+  "circleTargetRadius": 60,
+  "targetFlags": [
+    "generator"
+  ],
+  "weapons": [
+    {
+      "y": 1,
+      "x": 0,
+      "minShootVelocity": 2,
+      "shootCone": 10,
+      "reload": 80,
+      "shoot": {
+        "shots": 3,
+        "shotDelay": 3
+      },
+      "mirror": false,
+      "bullet": {
+        "type": "BasicBulletType",
+        "speed": 2.5,
+        "damage": 9,
+        "inaccuracy": 4,
+        "width": 7,
+        "height": 9,
+        "lifetime": 32,
+        "ammoMultiplier": 2
+      }
+    }
+  ]
+}

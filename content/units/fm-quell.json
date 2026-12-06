@@ -1,0 +1,63 @@
+{
+  "template": "ErekirUnitType",
+  "type": "payload",
+  "controller": "FlyingFollowAI",
+  "flying": true,
+  "lowAltitude": false,
+  "drag": 0.06,
+  "speed": 1.1,
+  "rotateSpeed": 3.2,
+  "accel": 0.1,
+  "health": 6000,
+  "armor": 4,
+  "hitSize": 36,
+  "payloadCapacity": 1024,
+  "targetAir": false,
+  "engineSize": 4.8,
+  "engineOffset": 15.25,
+  "range": 361.2,
+  "abilities": [
+    {
+      "type": "SuppressionFieldAbility",
+      "reload": 480,
+      "orbRadius": 5.3,
+      "y": 1
+    }
+  ],
+  "weapons": [
+    {
+      "name": "quell-weapon",
+      "x": 12.75,
+      "y": 1.25,
+      "rotate": true,
+      "rotateSpeed": 2,
+      "reload": 55,
+      "recoil": 1,
+      "rotationLimit": 60,
+      "bullet": {
+        "type": "BasicBulletType",
+        "sprite": "missile-large",
+        "speed": 4.3,
+        "damage": 70,
+        "lifetime": 29.76,
+        "rangeOverride": 361.2,
+        "width": 12,
+        "height": 22,
+        "hitSize": 7,
+        "keepVelocity": false,
+        "collidesGround": true,
+        "collidesAir": false,
+        "fragBullets": 1,
+        "fragVelocityMin": 1,
+        "fragOffsetMax": 1,
+        "fragBullet": {
+          "type": "ExplosionBulletType",
+          "speed": 0,
+          "splashDamage": 110,
+          "splashDamageRadius": 25,
+          "collidesAir": false
+        }
+      }
+    }
+  ]
+}
