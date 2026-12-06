@@ -2,5 +2,5 @@ name: funmade-mod
 displayName: FunMade Mod
 author: FunMade
 description: "[#ff9c5a]Ванильные юниты Serpulo[] из Mindustry — перенесены для тестов и изучения."
-version: "1.0"
+version: "1.1"
 minGameVersion: "160"
