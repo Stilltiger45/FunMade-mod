@@ -1,21 +1,26 @@
-// Сборщик контента мода.
+// Сборщик содержания мода.
 //
 // Mindustry начиная с 7.0 не позволяет создавать контент из JavaScript
 // (в scripts/global.js игры нет extendContent — там остался только extend(),
 // который умеет лишь переопределять методы существующих Java-классов).
-// Поэтому юниты описаны обычным JS (src/units/serpulo/, src/units/erekir/),
-// а этот файл превращает
-// их в content/units/*.json и bundles/*.properties, которые игра и читает.
+// Поэтому каждый юнит описан обычным JS-файлом вида
 //
-// Запуск:  npm run build   (или: bun src/build.js / node src/build.js)
+//     src/units/<планета>/<ветка>/<юнит>.js
+//
+// (по одному юниту на файл, без общих импортов — файл можно скопировать в
+// другой мод целиком). Этот файл превращает их в
+//
+//     content/units/<планета>/<ветка>/fm-<юнит>.json
+//     bundles/bundle.properties, bundles/bundle_ru.properties
+//
+// которые игра и читает. Запуск:  npm run build   (или: bun src/build.js)
+//
+// Структура папок контента совпадает с деревом спрайтов:
+//     sprites/units/<планета>/<ветка>/<юнит>/fm-<юнит>*.png
 
-import { readdir, unlink, writeFile } from "node:fs/promises";
-import { fileURLToPath } from "node:url";
+import { readdir, mkdir, rm, stat, writeFile } from "node:fs/promises";
+import { fileURLToPath, pathToFileURL } from "node:url";
 import path from "node:path";
-
-import { units } from "./units/index.js";
-import visuals from "./visuals.js";
-import { unitParts, weaponParts } from "./parts.js";
 
 const MOD_NAME = "funmade-mod";
 // Имена файлов контента и спрайтов НЕ должны совпадать с ванильными: иначе
@@ -23,102 +28,77 @@ const MOD_NAME = "funmade-mod";
 // а не новым юнитом. Поэтому все id получают префикс.
 const ID_PREFIX = "fm-";
 
+const PLANETS = ["serpulo", "erekir"];
+// Мета-поля живут только в JS и в bundles, в JSON контента не попадают.
+const META = new Set(["id", "displayName", "description", "descriptionRu"]);
+
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const at = (...p) => path.join(root, ...p);
 
-const META = new Set(["id", "displayName", "description", "descriptionRu"]);
-// Ключи, которые нельзя копировать из visuals.js: имя оружия и вложенные снаряды
-// (фрагмент/интервальная пуля) обрабатываются отдельно, иначе в JSON попал бы
-// объект без type.
-const SKIP_MERGE = new Set(["name", "fragBullet", "intervalBullet"]);
-
-// Дописывает поля, которых нет в описании юнита. Уже заданные значения
-// (reload, damage, our geometry) не перетираются.
-function mergeMissing(target, extra) {
-  for (const [key, value] of Object.entries(extra ?? {})) {
-    if (SKIP_MERGE.has(key)) continue;
-    if (target[key] === undefined) target[key] = value;
-  }
+async function branchNames(planet) {
+  const entries = await readdir(at("src", "units", planet), { withFileTypes: true });
+  return entries.filter((e) => e.isDirectory()).map((e) => e.name).sort();
 }
 
-// Подмешивает эффекты/звуки/цвета из src/visuals.js.
-// Спрайт снаряда всегда берётся из оригинала: в src/units/*.js он часто
-// заменён на "missile-large" как заглушка.
-function applyVisuals(content, vis) {
-  if (!vis) return;
-  mergeMissing(content, vis.unit);
-
-  const byName = new Map();
-  for (const w of vis.weapons ?? []) {
-    if (w.weapon?.name) byName.set(w.weapon.name, w);
+async function collectUnits() {
+  const units = [];
+  for (const planet of PLANETS) {
+    for (const branch of await branchNames(planet)) {
+      const dir = at("src", "units", planet, branch);
+      const files = (await readdir(dir)).filter((f) => f.endsWith(".js")).sort();
+      for (const file of files) {
+        const unit = (await import(pathToFileURL(path.join(dir, file)).href)).default;
+        if (!unit || typeof unit !== "object") {
+          throw new Error(`${planet}/${branch}/${file}: нет export default с объектом юнита`);
+        }
+        const expected = file.replace(/\.js$/, "");
+        if (unit.id !== expected) {
+          throw new Error(`${planet}/${branch}/${file}: id "${unit.id}" не совпадает с именем файла`);
+        }
+        units.push({ planet, branch, unit });
+      }
+    }
   }
-
-  (content.weapons ?? []).forEach((weapon, index) => {
-    const entry = (weapon.name && byName.get(weapon.name)) || (vis.weapons ?? [])[index];
-    if (!entry) return;
-
-    mergeMissing(weapon, entry.weapon);
-    if (!weapon.bullet || !entry.bullet) return;
-
-    if (entry.bullet.sprite) weapon.bullet.sprite = entry.bullet.sprite;
-    mergeMissing(weapon.bullet, entry.bullet);
-
-    // Пуля-обёртка со spawnUnit не рисуется: игра создаёт вместо неё юнит
-    // (BulletType.spawnUnit), поэтому спрайт из оригинала ей не нужен, а
-    // backColor есть только у BasicBulletType и превращается в
-    // "Unknown field" при парсинге.
-    if (weapon.bullet.spawnUnit) {
-      delete weapon.bullet.sprite;
-      delete weapon.bullet.backColor;
-    }
-
-    if (weapon.bullet.fragBullet && entry.bullet.fragBullet) {
-      mergeMissing(weapon.bullet.fragBullet, entry.bullet.fragBullet);
-    }
-  });
+  return units;
 }
 
 async function main() {
-  // Удаляем старые сгенерированные файлы, иначе переименованный/удалённый юнит
-  // остался бы в content/ и игра приняла бы его за патч ванильного контента.
-  for (const file of await readdir(at("content", "units"))) {
-    if (file.endsWith(".json")) await unlink(at("content", "units", file));
-  }
+  const units = await collectUnits();
+  if (!units.length) throw new Error("Не найдено ни одного юнита в src/units/*/*/*.js");
 
-  const sprites = new Set(await readdir(at("sprites", "units")));
+  // Контент целиком генерируется: старые файлы (в т.ч. от прежней плоской
+  // раскладки) нельзя оставлять, иначе игра примет их за патчи ванильных юнитов.
+  await rm(at("content", "units"), { recursive: true, force: true });
+
   const en = ["# Сгенерировано src/build.js — не редактируйте вручную.", ""];
   const ru = ["# Сгенерировано src/build.js — не редактируйте вручную.", ""];
   const ids = new Set();
+  const perPlanet = new Map(PLANETS.map((p) => [p, 0]));
 
-  for (const unit of units) {
-    const { id, displayName, description, descriptionRu, ...content } = unit;
+  for (const { planet, branch, unit } of units) {
+    const { id, displayName, description, descriptionRu } = unit;
 
-    if (!id) throw new Error(`Юнит без id: ${JSON.stringify(unit).slice(0, 80)}`);
-    if (ids.has(id)) throw new Error(`Повторяющийся id юнита: ${id}`);
-    ids.add(id);
-
-    applyVisuals(content, visuals[id]);
-
-    // Детали (parts) нельзя взять из visuals.js: анимация деталей в JSON — это
-    // объект PartProgress с цепочкой операций, поэтому они описаны вручную
-    // в src/parts.js (перенос из UnitTypes.java v160.8).
-    if (unitParts[id]?.length) {
-      content.parts = [...(content.parts ?? []), ...unitParts[id]];
-    }
-    for (const weapon of content.weapons ?? []) {
-      const parts = weaponParts[weapon.name];
-      if (parts?.length) weapon.parts = [...(weapon.parts ?? []), ...parts];
-    }
-
+    if (!id || !displayName) throw new Error(`Юнит без id/displayName в ${planet}/${branch}`);
     const contentId = ID_PREFIX + id;
+    if (ids.has(contentId)) throw new Error(`Повторяющийся id юнита: ${id}`);
+    ids.add(contentId);
 
-    // Основной спрайт: игра ищет его по имени контента внутри папки units.
-    if (!sprites.has(`${contentId}.png`)) {
-      throw new Error(`Нет спрайта sprites/units/${contentId}.png для юнита "${id}"`);
+    const content = {};
+    for (const [key, value] of Object.entries(unit)) {
+      if (!META.has(key)) content[key] = value;
     }
 
+    // Основной спрайт лежит рядом с юнитом: sprites/units/<планета>/<ветка>/<юнит>/
+    const sprite = at("sprites", "units", planet, branch, id, `${contentId}.png`);
+    try {
+      await stat(sprite);
+    } catch {
+      throw new Error(`Нет спрайта sprites/units/${planet}/${branch}/${id}/${contentId}.png`);
+    }
+
+    await mkdir(at("content", "units", planet, branch), { recursive: true });
     await writeFile(
-      at("content", "units", `${contentId}.json`),
+      at("content", "units", planet, branch, `${contentId}.json`),
       JSON.stringify(content, null, 2) + "\n",
       "utf8",
     );
@@ -130,12 +110,15 @@ async function main() {
       `${key}.description = ${descriptionRu}`,
       "",
     );
+
+    perPlanet.set(planet, perPlanet.get(planet) + 1);
   }
 
   await writeFile(at("bundles", "bundle.properties"), en.join("\n"), "utf8");
   await writeFile(at("bundles", "bundle_ru.properties"), ru.join("\n"), "utf8");
 
-  console.log(`Готово: ${units.length} юнитов -> content/units/, bundles/`);
+  const summary = PLANETS.map((p) => `${p}: ${perPlanet.get(p)}`).join(", ");
+  console.log(`Готово: ${units.length} юнитов (${summary}) -> content/units/<планета>/<ветка>/, bundles/`);
 }
 
 main().catch((e) => {
