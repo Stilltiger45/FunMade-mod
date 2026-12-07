@@ -36,6 +36,7 @@ jobs:
           set -euo pipefail
           mkdir -p dist/FunMade-Mod
           cp -r mod.hjson package.json content sprites bundles src dist/FunMade-Mod/
+          if [ -d scripts ]; then cp -r scripts dist/FunMade-Mod/; fi
           if [ -f README.md ]; then cp README.md dist/FunMade-Mod/; fi
           cd dist
           zip -qr "../FunMade-Mod-${GITHUB_REF_NAME}.zip" FunMade-Mod
