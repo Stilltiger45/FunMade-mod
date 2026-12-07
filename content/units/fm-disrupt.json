@@ -24,6 +24,24 @@
       "particleSize": 3,
       "y": 10,
       "particles": 10
+    },
+    {
+      "type": "SuppressionFieldAbility",
+      "orbRadius": 5,
+      "particleSize": 3,
+      "x": -10.75,
+      "y": -8,
+      "particles": 10,
+      "active": false
+    },
+    {
+      "type": "SuppressionFieldAbility",
+      "orbRadius": 5,
+      "particleSize": 3,
+      "x": 10.75,
+      "y": -8,
+      "particles": 10,
+      "active": false
     }
   ],
   "weapons": [

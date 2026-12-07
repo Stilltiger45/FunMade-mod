@@ -35,6 +35,20 @@ export default [
     engineSize: 2,
     itemCapacity: 0,
     useEngineElevation: false,
+    // в оригинале: new MoveEffectAbility(0, -7, Pal.sapBulletBack,
+    // Fx.missileTrailShort, 4){ teamColor = true } — шлейф из-под корпуса
+    abilities: [
+      {
+        type: "MoveEffectAbility",
+        x: 0,
+        y: -7,
+        color: "6d56bf",
+        effect: "missileTrailShort",
+        interval: 4,
+        teamColor: true,
+        display: false,
+      },
+    ],
     weapons: [
       {
         name: "elude-weapon",
@@ -269,6 +283,9 @@ export default [
     targetAir: false,
     engineSize: 6,
     engineOffset: 25.25,
+    // В оригинале у Disrupt три сферы SuppressionFieldAbility: центральная
+    // (y = 10) реально подавляет, а две по бокам (x = ±43/4 = ±10.75, y = -8,
+    // active = false) — только визуальные «круги» на корпусе.
     abilities: [
       {
         type: "SuppressionFieldAbility",
@@ -278,6 +295,24 @@ export default [
         particleSize: 3,
         y: 10,
         particles: 10,
+      },
+      {
+        type: "SuppressionFieldAbility",
+        orbRadius: 5,
+        particleSize: 3,
+        x: -10.75,
+        y: -8,
+        particles: 10,
+        active: false,
+      },
+      {
+        type: "SuppressionFieldAbility",
+        orbRadius: 5,
+        particleSize: 3,
+        x: 10.75,
+        y: -8,
+        particles: 10,
+        active: false,
       },
     ],
     weapons: [

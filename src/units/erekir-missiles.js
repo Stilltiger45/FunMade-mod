@@ -127,7 +127,7 @@ export default [
             lifetime: 50,
             waveStroke: 5,
             waveLife: 12,
-            waveColor: "b7a5ff",
+            waveColor: "b8a6ff",
             sparkColor: "a393fe",
             smokeColor: "a393fe",
             waveRad: 40,

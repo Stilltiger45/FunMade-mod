@@ -15,6 +15,18 @@
   "engineSize": 2,
   "itemCapacity": 0,
   "useEngineElevation": false,
+  "abilities": [
+    {
+      "type": "MoveEffectAbility",
+      "x": 0,
+      "y": -7,
+      "color": "6d56bf",
+      "effect": "missileTrailShort",
+      "interval": 4,
+      "teamColor": true,
+      "display": false
+    }
+  ],
   "weapons": [
     {
       "name": "elude-weapon",
