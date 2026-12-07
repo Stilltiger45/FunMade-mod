@@ -76,6 +76,9 @@ export default {
             "type": "WaveEffect",
             "colorFrom": "8ca9e8",
             "colorTo": "8ca9e8",
+            // в оригинале: sizeTo = splashDamageRadius + 2 (19 + 2); без поля
+            // WaveEffect берёт дефолт 100 — волна выглядела огромной
+            "sizeTo": 21,
             "lifetime": 9,
             "strokeFrom": 2
           }
@@ -86,6 +89,9 @@ export default {
             "type": "WaveEffect",
             "colorFrom": "8ca9e8",
             "colorTo": "8ca9e8",
+            // в оригинале: sizeTo = splashDamageRadius + 2 (19 + 2); без поля
+            // WaveEffect берёт дефолт 100 — волна выглядела огромной
+            "sizeTo": 21,
             "lifetime": 9,
             "strokeFrom": 2
           }

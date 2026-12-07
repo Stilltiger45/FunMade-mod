@@ -62,6 +62,7 @@
             "type": "WaveEffect",
             "colorFrom": "8ca9e8",
             "colorTo": "8ca9e8",
+            "sizeTo": 21,
             "lifetime": 9,
             "strokeFrom": 2
           }
@@ -72,6 +73,7 @@
             "type": "WaveEffect",
             "colorFrom": "8ca9e8",
             "colorTo": "8ca9e8",
+            "sizeTo": 21,
             "lifetime": 9,
             "strokeFrom": 2
           }
