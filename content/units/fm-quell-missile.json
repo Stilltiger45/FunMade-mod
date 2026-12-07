@@ -3,7 +3,7 @@
   "targetAir": false,
   "speed": 4.3,
   "maxRange": 6,
-  "lifetime": 54,
+  "lifetime": 84,
   "health": 45,
   "outlineColor": "2d2f39",
   "trailColor": "6d56bf",

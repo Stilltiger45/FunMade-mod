@@ -3,7 +3,8 @@
 // Mindustry начиная с 7.0 не позволяет создавать контент из JavaScript
 // (в scripts/global.js игры нет extendContent — там остался только extend(),
 // который умеет лишь переопределять методы существующих Java-классов).
-// Поэтому юниты описаны обычным JS (src/units/*.js), а этот файл превращает
+// Поэтому юниты описаны обычным JS (src/units/serpulo/, src/units/erekir/),
+// а этот файл превращает
 // их в content/units/*.json и bundles/*.properties, которые игра и читает.
 //
 // Запуск:  npm run build   (или: bun src/build.js / node src/build.js)
@@ -61,6 +62,15 @@ function applyVisuals(content, vis) {
 
     if (entry.bullet.sprite) weapon.bullet.sprite = entry.bullet.sprite;
     mergeMissing(weapon.bullet, entry.bullet);
+
+    // Пуля-обёртка со spawnUnit не рисуется: игра создаёт вместо неё юнит
+    // (BulletType.spawnUnit), поэтому спрайт из оригинала ей не нужен, а
+    // backColor есть только у BasicBulletType и превращается в
+    // "Unknown field" при парсинге.
+    if (weapon.bullet.spawnUnit) {
+      delete weapon.bullet.sprite;
+      delete weapon.bullet.backColor;
+    }
 
     if (weapon.bullet.fragBullet && entry.bullet.fragBullet) {
       mergeMissing(weapon.bullet.fragBullet, entry.bullet.fragBullet);

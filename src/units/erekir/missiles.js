@@ -65,7 +65,10 @@ export default [
     targetAir: false,
     speed: 4.3,
     maxRange: 6,
-    lifetime: 54,
+    // Ракета стартует сразу из ствола (spawnUnit), поэтому летит всю
+    // дистанцию сама: 1.4 c (в оригинале 0.496 c летела пуля + 0.904 c ракета)
+    // → 84 тика * 4.3 = 361.2 — ровно rangeOverride оружия.
+    lifetime: 84,
     health: 45,
     outlineColor: "2d2f39",
     trailColor: "6d56bf",
