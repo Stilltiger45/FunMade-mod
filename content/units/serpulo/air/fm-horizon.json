@@ -31,16 +31,20 @@
       "ignoreRotation": true,
       "bullet": {
         "type": "BombBulletType",
-        "speed": 27,
-        "splashDamage": 25,
-        "damage": 12.5,
+        "speed": 0.7,
+        "damage": 13.5,
+        "splashDamage": 27,
+        "splashDamageRadius": 25,
         "width": 10,
         "height": 14,
+        "shootEffect": "none",
+        "smokeEffect": "none",
+        "hitEffect": "flakExplosion",
         "status": "blasted",
-        "statusDuration": 60,
-        "hitEffect": "flakExplosion"
+        "statusDuration": 60
       },
-      "shootSound": "shootHorizon"
+      "shootSound": "shootHorizon",
+      "ejectEffect": "none"
     }
   ],
   "moveSound": "loopThruster"

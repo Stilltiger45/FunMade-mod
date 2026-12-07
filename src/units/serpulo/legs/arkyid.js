@@ -48,7 +48,11 @@ export default {
         "damage": 40,
         "width": 0.55,
         "lifetime": 30,
-        "knockback": -1
+        "knockback": -1,
+        "color": "bf92f9",
+        "hitColor": "bf92f9",
+        "shootEffect": "shootSmall",
+        "despawnEffect": "none"
       },
       "shootSound": "shootSap"
     },
@@ -65,7 +69,11 @@ export default {
         "damage": 40,
         "width": 0.55,
         "lifetime": 30,
-        "knockback": -1
+        "knockback": -1,
+        "color": "bf92f9",
+        "hitColor": "bf92f9",
+        "shootEffect": "shootSmall",
+        "despawnEffect": "none"
       },
       "shootSound": "shootSap"
     },
@@ -82,7 +90,11 @@ export default {
         "damage": 40,
         "width": 0.55,
         "lifetime": 30,
-        "knockback": -1
+        "knockback": -1,
+        "color": "bf92f9",
+        "hitColor": "bf92f9",
+        "shootEffect": "shootSmall",
+        "despawnEffect": "none"
       },
       "shootSound": "shootSap"
     },

@@ -53,9 +53,10 @@ export default {
         "type": "LaserBulletType",
         "length": 160,
         "damage": 48,
-        "width": 8,
-        "sideWidth": 0,
+        "width": 4,
+        "lengthFalloff": 0,
         "sideLength": 0,
+        "sideWidth": 0,
         "sideAngle": 0,
         "colors": [
           "ffffff",
@@ -65,7 +66,9 @@ export default {
         "hitColor": "feb380",
         "shootEffect": "shootBigColor",
         "hitEffect": "hitBulletColor",
-        "smokeEffect": "colorSpark"
+        "despawnEffect": "none",
+        "smokeEffect": "colorSpark",
+        "laserEffect": "none"
       },
       "shootSound": "shootLocus",
       "layerOffset": 0.0001,
