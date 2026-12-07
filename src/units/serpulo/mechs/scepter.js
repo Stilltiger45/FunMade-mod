@@ -62,7 +62,9 @@ export default {
           "type": "LightningBulletType",
           "damage": 5,
           "lightningLength": 3,
-          "lightningLengthRand": 4
+          "lightningLengthRand": 4,
+          "lightningColor": "f3e979",
+          "hitEffect": "hitLancerLow"
         },
         "shootEffect": "shootBig",
         "hitEffect": "blastExplosion",

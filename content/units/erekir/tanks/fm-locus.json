@@ -36,11 +36,20 @@
         "spread": 3.5
       },
       "bullet": {
-        "type": "RailBulletType",
+        "type": "LaserBulletType",
         "length": 160,
         "damage": 48,
-        "pierceDamageFactor": 0.8,
+        "width": 8,
+        "sideWidth": 0,
+        "sideLength": 0,
+        "sideAngle": 0,
+        "colors": [
+          "ffffff",
+          "feb380",
+          "feb380"
+        ],
         "hitColor": "feb380",
+        "shootEffect": "shootBigColor",
         "hitEffect": "hitBulletColor",
         "smokeEffect": "colorSpark"
       },

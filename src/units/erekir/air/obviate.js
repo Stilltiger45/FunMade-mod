@@ -61,7 +61,8 @@ export default {
           "ammoMultiplier": 1,
           "lightningLength": 3,
           "lightningLengthRand": 6,
-          "buildingDamageMultiplier": 0.25
+          "buildingDamageMultiplier": 0.25,
+          "lightningColor": "bf92f9"
         },
         "lightning": 8,
         "lightningDamage": 17,
