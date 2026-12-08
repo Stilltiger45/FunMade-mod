@@ -13,6 +13,7 @@ export default {
   "displayName": "Avert",
   "description": "Fires twisting pairs of bullets at enemy targets.",
   "descriptionRu": "Стреляет закрученными парами пуль по вражеским целям.",
+  "sprite": "sprites/units/erekir/air/avert/fm-avert.png",
   "template": "ErekirUnitType",
   "type": "flying",
   "flying": true,
@@ -29,7 +30,7 @@ export default {
   "itemCapacity": 0,
   "weapons": [
     {
-      "name": "avert-weapon",
+      "name": "fm-avert-weapon",
       "reload": 35,
       "x": 0,
       "y": 6.5,

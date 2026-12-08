@@ -30,7 +30,7 @@
   "targetAir": false,
   "weapons": [
     {
-      "name": "collaris-weapon",
+      "name": "fm-collaris-weapon",
       "mirror": true,
       "rotationLimit": 30,
       "rotateSpeed": 0.4,

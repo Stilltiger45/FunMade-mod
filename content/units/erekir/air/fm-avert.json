@@ -15,7 +15,7 @@
   "itemCapacity": 0,
   "weapons": [
     {
-      "name": "avert-weapon",
+      "name": "fm-avert-weapon",
       "reload": 35,
       "x": 0,
       "y": 6.5,

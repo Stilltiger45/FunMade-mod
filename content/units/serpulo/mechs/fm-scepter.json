@@ -18,7 +18,7 @@
   ],
   "weapons": [
     {
-      "name": "scepter-weapon",
+      "name": "fm-scepter-weapon",
       "top": false,
       "x": 16,
       "y": 1,
@@ -61,7 +61,7 @@
       "shootSound": "shootScepter"
     },
     {
-      "name": "scepter-mount",
+      "name": "fm-scepter-mount",
       "x": 8.5,
       "y": 6,
       "reload": 12,
@@ -81,7 +81,7 @@
       "shootSound": "shootScepterSecondary"
     },
     {
-      "name": "scepter-mount",
+      "name": "fm-scepter-mount",
       "x": 8.5,
       "y": -7,
       "reload": 15,

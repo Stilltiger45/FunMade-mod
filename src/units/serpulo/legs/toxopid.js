@@ -13,6 +13,7 @@ export default {
   "displayName": "Toxopid",
   "description": "Fires large electric cluster-shells and piercing lasers at enemy targets. Can step over most terrain.",
   "descriptionRu": "Стреляет большими электрическими кассетными снарядами и пробивающими лазерами. Переступает большинство препятствий.",
+  "sprite": "sprites/units/serpulo/legs/toxopid/fm-toxopid.png",
   "type": "legs",
   "drag": 0.1,
   "speed": 0.5,
@@ -37,7 +38,7 @@ export default {
   "shadowElevation": 0.95,
   "weapons": [
     {
-      "name": "large-purple-mount",
+      "name": "fm-large-purple-mount",
       "y": -5,
       "x": 11,
       "shootY": 7,
@@ -71,7 +72,7 @@ export default {
       "shootSound": "shootToxopidShotgun"
     },
     {
-      "name": "toxopid-cannon",
+      "name": "fm-toxopid-cannon",
       "y": -14,
       "x": 0,
       "shootY": 22,

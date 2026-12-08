@@ -13,6 +13,7 @@ export default {
   "displayName": "Fortress",
   "description": "Fires long-range artillery at enemy ground targets.",
   "descriptionRu": "Бьёт дальнобойной артиллерией по наземным целям.",
+  "sprite": "sprites/units/serpulo/mechs/fortress/fm-fortress.png",
   "type": "mech",
   "speed": 0.43,
   "hitSize": 13,
@@ -22,7 +23,7 @@ export default {
   "armor": 9,
   "weapons": [
     {
-      "name": "artillery",
+      "name": "fm-artillery",
       "top": false,
       "x": 9,
       "y": 1,

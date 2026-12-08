@@ -13,6 +13,7 @@ export default {
   "displayName": "Evoke",
   "description": "Builds structures to defend the Bastion core. Repairs structures with a beam. Capable of carrying 2x2 structures.",
   "descriptionRu": "Строит оборону для ядра Bastion, ремонтирует постройки лучом. Может переносить конструкции 2x2.",
+  "sprite": "sprites/units/erekir/support/evoke/fm-evoke.png",
   "template": "ErekirUnitType",
   "type": "payload",
   "coreUnitDock": true,

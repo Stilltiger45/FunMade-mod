@@ -13,6 +13,7 @@ export default {
   "displayName": "Flare",
   "description": "Fires standard bullets at enemy ground targets.",
   "descriptionRu": "Стреляет обычными пулями по наземным целям.",
+  "sprite": "sprites/units/serpulo/air/flare/fm-flare.png",
   "type": "flying",
   "flying": true,
   "speed": 2.7,

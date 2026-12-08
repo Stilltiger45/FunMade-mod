@@ -29,7 +29,7 @@
   ],
   "weapons": [
     {
-      "name": "elude-weapon",
+      "name": "fm-elude-weapon",
       "y": -2,
       "x": 4,
       "top": true,

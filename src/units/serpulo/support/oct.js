@@ -13,6 +13,7 @@ export default {
   "displayName": "Oct",
   "description": "Protects nearby allies with a regenerating shield. Capable of carrying most ground units.",
   "descriptionRu": "Прикрывает союзников восстанавливающимся щитом. Может переносить почти любых наземных юнитов.",
+  "sprite": "sprites/units/serpulo/support/oct/fm-oct.png",
   "type": "payload",
   "controller": "DefenderAI",
   "armor": 20,

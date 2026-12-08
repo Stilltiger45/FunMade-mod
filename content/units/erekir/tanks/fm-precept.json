@@ -31,7 +31,7 @@
   ],
   "weapons": [
     {
-      "name": "precept-weapon",
+      "name": "fm-precept-weapon",
       "reload": 80,
       "shootY": 16,
       "recoil": 3,

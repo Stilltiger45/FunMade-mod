@@ -13,6 +13,7 @@ export default {
   "displayName": "Locus",
   "description": "Fires alternating bullets at enemy targets.",
   "descriptionRu": "Стреляет по вражеским целям попеременно из двух стволов.",
+  "sprite": "sprites/units/erekir/tanks/locus/fm-locus.png",
   "template": "TankUnitType",
   "type": "tank",
   "hitSize": 18,
@@ -34,7 +35,7 @@ export default {
   ],
   "weapons": [
     {
-      "name": "locus-weapon",
+      "name": "fm-locus-weapon",
       "reload": 18,
       "shootY": 10,
       "recoil": 1,

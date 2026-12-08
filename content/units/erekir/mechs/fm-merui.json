@@ -29,7 +29,7 @@
   "targetAir": false,
   "weapons": [
     {
-      "name": "merui-weapon",
+      "name": "fm-merui-weapon",
       "mirror": false,
       "x": 0,
       "y": 1,

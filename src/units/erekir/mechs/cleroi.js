@@ -13,6 +13,7 @@ export default {
   "displayName": "Cleroi",
   "description": "Fires dual shells at enemy targets. Targets enemy projectiles with point defense turrets. Can step over most terrain.",
   "descriptionRu": "Стреляет парными снарядами и сбивает вражеские снаряды точечной обороной. Переступает большинство препятствий.",
+  "sprite": "sprites/units/erekir/mechs/cleroi/fm-cleroi.png",
   "template": "ErekirUnitType",
   "type": "legs",
   "speed": 0.6,
@@ -37,7 +38,7 @@ export default {
   "shadowElevation": 0.2,
   "weapons": [
     {
-      "name": "cleroi-weapon",
+      "name": "fm-cleroi-weapon",
       "x": 3.5,
       "y": 8.25,
       "reload": 33,
@@ -98,7 +99,7 @@ export default {
       "heatColor": "ff0000"
     },
     {
-      "name": "cleroi-point-defense",
+      "name": "fm-cleroi-point-defense",
       "type": "PointDefenseWeapon",
       "x": 4,
       "y": -5,

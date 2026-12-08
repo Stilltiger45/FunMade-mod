@@ -43,7 +43,7 @@
   ],
   "weapons": [
     {
-      "name": "tecta-weapon",
+      "name": "fm-tecta-weapon",
       "mirror": true,
       "top": false,
       "x": 15.5,

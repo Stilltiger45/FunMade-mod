@@ -13,6 +13,7 @@ export default {
   "displayName": "Scepter",
   "description": "Fires a barrage of charged bullets at enemy targets.",
   "descriptionRu": "Обстреливает вражеские цели очередями заряженных снарядов.",
+  "sprite": "sprites/units/serpulo/mechs/scepter/fm-scepter.png",
   "type": "mech",
   "speed": 0.36,
   "hitSize": 22,
@@ -32,7 +33,7 @@ export default {
   ],
   "weapons": [
     {
-      "name": "scepter-weapon",
+      "name": "fm-scepter-weapon",
       "top": false,
       "x": 16,
       "y": 1,
@@ -75,7 +76,7 @@ export default {
       "shootSound": "shootScepter"
     },
     {
-      "name": "scepter-mount",
+      "name": "fm-scepter-mount",
       "x": 8.5,
       "y": 6,
       "reload": 12,
@@ -95,7 +96,7 @@ export default {
       "shootSound": "shootScepterSecondary"
     },
     {
-      "name": "scepter-mount",
+      "name": "fm-scepter-mount",
       "x": 8.5,
       "y": -7,
       "reload": 15,

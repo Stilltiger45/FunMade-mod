@@ -13,6 +13,7 @@ export default {
   "displayName": "Antumbra",
   "description": "Fires a barrage of bullets at enemy targets.",
   "descriptionRu": "Обстреливает вражеские цели шквалом снарядов и ракет.",
+  "sprite": "sprites/units/serpulo/air/antumbra/fm-antumbra.png",
   "type": "flying",
   "flying": true,
   "speed": 0.8,
@@ -31,7 +32,7 @@ export default {
   ],
   "weapons": [
     {
-      "name": "missiles-mount",
+      "name": "fm-missiles-mount",
       "y": 8,
       "x": 17,
       "reload": 20,
@@ -57,7 +58,7 @@ export default {
       "shootSound": "shootMissile"
     },
     {
-      "name": "missiles-mount",
+      "name": "fm-missiles-mount",
       "y": -8,
       "x": 17,
       "reload": 35,
@@ -83,7 +84,7 @@ export default {
       "shootSound": "shootMissile"
     },
     {
-      "name": "large-bullet-mount",
+      "name": "fm-large-bullet-mount",
       "y": 2,
       "x": 10,
       "shootY": 10,

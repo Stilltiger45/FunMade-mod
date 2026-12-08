@@ -13,6 +13,7 @@ export default {
   "displayName": "Merui",
   "description": "Fires long-range artillery at enemy ground targets. Can step over most terrain.",
   "descriptionRu": "Бьёт дальнобойной артиллерией по наземным целям. Переступает большинство препятствий.",
+  "sprite": "sprites/units/erekir/mechs/merui/fm-merui.png",
   "template": "ErekirUnitType",
   "type": "legs",
   "speed": 0.72,
@@ -43,7 +44,7 @@ export default {
   "targetAir": false,
   "weapons": [
     {
-      "name": "merui-weapon",
+      "name": "fm-merui-weapon",
       "mirror": false,
       "x": 0,
       "y": 1,

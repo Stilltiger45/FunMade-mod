@@ -13,6 +13,7 @@ export default {
   "displayName": "Reign",
   "description": "Fires a barrage of massive piercing bullets at enemy targets.",
   "descriptionRu": "Обрушивает на вражеские цели массивные пробивающие снаряды.",
+  "sprite": "sprites/units/serpulo/mechs/reign/fm-reign.png",
   "type": "mech",
   "speed": 0.4,
   "hitSize": 30,
@@ -21,7 +22,7 @@ export default {
   "armor": 30,
   "weapons": [
     {
-      "name": "reign-weapon",
+      "name": "fm-reign-weapon",
       "top": false,
       "x": 21.5,
       "y": 1,

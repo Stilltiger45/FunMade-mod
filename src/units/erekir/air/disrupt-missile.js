@@ -13,6 +13,7 @@ export default {
   "displayName": "Disrupt Missile",
   "description": "Long-range suppression missile launched by the Disrupt.",
   "descriptionRu": "Дальнобойная ракета подавления, которую запускает Disrupt.",
+  "sprite": "sprites/units/erekir/air/disrupt-missile/fm-disrupt-missile.png",
   "template": "MissileUnitType",
   "targetAir": false,
   "speed": 4.6,

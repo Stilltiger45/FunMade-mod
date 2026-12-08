@@ -23,7 +23,7 @@
   "shadowElevation": 0.2,
   "weapons": [
     {
-      "name": "cleroi-weapon",
+      "name": "fm-cleroi-weapon",
       "x": 3.5,
       "y": 8.25,
       "reload": 33,
@@ -80,7 +80,7 @@
       "heatColor": "ff0000"
     },
     {
-      "name": "cleroi-point-defense",
+      "name": "fm-cleroi-point-defense",
       "type": "PointDefenseWeapon",
       "x": 4,
       "y": -5,

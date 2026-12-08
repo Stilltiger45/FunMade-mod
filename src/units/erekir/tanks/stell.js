@@ -13,6 +13,7 @@ export default {
   "displayName": "Stell",
   "description": "Fires standard bullets at enemy targets.",
   "descriptionRu": "Стреляет обычными пулями по вражеским целям.",
+  "sprite": "sprites/units/erekir/tanks/stell/fm-stell.png",
   "template": "TankUnitType",
   "type": "tank",
   "hitSize": 12,
@@ -33,7 +34,7 @@ export default {
   ],
   "weapons": [
     {
-      "name": "stell-weapon",
+      "name": "fm-stell-weapon",
       "reload": 50,
       "shootY": 4.5,
       "recoil": 1,

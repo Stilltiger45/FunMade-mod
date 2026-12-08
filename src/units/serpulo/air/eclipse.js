@@ -13,6 +13,7 @@ export default {
   "displayName": "Eclipse",
   "description": "Fires two piercing lasers and a barrage of flak at enemy targets.",
   "descriptionRu": "Бьёт двумя пробивающими лазерами и осыпает врагов осколочными снарядами.",
+  "sprite": "sprites/units/serpulo/air/eclipse/fm-eclipse.png",
   "type": "flying",
   "flying": true,
   "speed": 0.54,
@@ -32,7 +33,7 @@ export default {
   ],
   "weapons": [
     {
-      "name": "large-laser-mount",
+      "name": "fm-large-laser-mount",
       "shake": 4,
       "shootY": 9,
       "x": 18,
@@ -59,7 +60,7 @@ export default {
       "shootSound": "shootEclipse"
     },
     {
-      "name": "large-artillery",
+      "name": "fm-large-artillery",
       "x": 11,
       "y": 27,
       "rotateSpeed": 2,
@@ -83,7 +84,7 @@ export default {
       "shootSound": "shootCyclone"
     },
     {
-      "name": "large-artillery",
+      "name": "fm-large-artillery",
       "y": -13,
       "x": 20,
       "reload": 12,

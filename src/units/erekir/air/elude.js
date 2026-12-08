@@ -13,6 +13,7 @@ export default {
   "displayName": "Elude",
   "description": "Fires pairs of homing bullets at enemy targets. Can float over bodies of liquid.",
   "descriptionRu": "Стреляет парами самонаводящихся пуль. Может парить над жидкостью.",
+  "sprite": "sprites/units/erekir/air/elude/fm-elude.png",
   "template": "ErekirUnitType",
   "type": "hover",
   "hovering": true,
@@ -43,7 +44,7 @@ export default {
   ],
   "weapons": [
     {
-      "name": "elude-weapon",
+      "name": "fm-elude-weapon",
       "y": -2,
       "x": 4,
       "top": true,

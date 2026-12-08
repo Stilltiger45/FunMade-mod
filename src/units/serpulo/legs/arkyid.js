@@ -13,6 +13,7 @@ export default {
   "displayName": "Arkyid",
   "description": "Fires large sapping laser beams at enemy targets, repairing itself in the process. Can step over most terrain.",
   "descriptionRu": "Бьёт мощными ослабляющими лазерами и попутно лечится. Переступает большинство препятствий.",
+  "sprite": "sprites/units/serpulo/legs/arkyid/fm-arkyid.png",
   "type": "legs",
   "drag": 0.1,
   "speed": 0.62,
@@ -36,7 +37,7 @@ export default {
   "shadowElevation": 0.65,
   "weapons": [
     {
-      "name": "spiroct-weapon",
+      "name": "fm-spiroct-weapon",
       "reload": 9,
       "x": 4,
       "y": 8,
@@ -57,7 +58,7 @@ export default {
       "shootSound": "shootSap"
     },
     {
-      "name": "spiroct-weapon",
+      "name": "fm-spiroct-weapon",
       "reload": 14,
       "x": 9,
       "y": 6,
@@ -78,7 +79,7 @@ export default {
       "shootSound": "shootSap"
     },
     {
-      "name": "spiroct-weapon",
+      "name": "fm-spiroct-weapon",
       "reload": 22,
       "x": 14,
       "y": 0,
@@ -99,7 +100,7 @@ export default {
       "shootSound": "shootSap"
     },
     {
-      "name": "large-purple-mount",
+      "name": "fm-large-purple-mount",
       "y": -7,
       "x": 9,
       "shootY": 7,

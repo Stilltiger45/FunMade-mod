@@ -13,6 +13,7 @@ export default {
   "displayName": "Poly",
   "description": "Automatically rebuilds destroyed structures and assists other units in construction.",
   "descriptionRu": "Восстанавливает разрушенные постройки и помогает другим юнитам строить.",
+  "sprite": "sprites/units/serpulo/support/poly/fm-poly.png",
   "type": "flying",
   "flying": true,
   "drag": 0.05,
@@ -37,7 +38,7 @@ export default {
   ],
   "weapons": [
     {
-      "name": "poly-weapon",
+      "name": "fm-poly-weapon",
       "top": false,
       "y": -2.5,
       "x": 3.75,

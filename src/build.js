@@ -15,8 +15,13 @@
 //
 // которые игра и читает. Запуск:  npm run build   (или: bun src/build.js)
 //
-// Структура папок контента совпадает с деревом спрайтов:
-//     sprites/units/<планета>/<ветка>/<юнит>/fm-<юнит>*.png
+// Текстуры юнит берёт напрямую: в файле юнита есть поле "sprite" с путём от
+// корня мода (например sprites/units/serpulo/air/flare/fm-flare.png). Скрипт
+// только проверяет, что файл есть и назван как имя контента — именно по имени
+// файла (fm-<юнит>.png) игра и находит текстуру юнита.
+//
+// Текстуры оружия и частей лежат рядом и тоже с префиксом fm-, их имена
+// указаны в самих юнитах (weapons[].name, parts[].suffix).
 
 import { readdir, mkdir, rm, stat, writeFile } from "node:fs/promises";
 import { fileURLToPath, pathToFileURL } from "node:url";
@@ -30,7 +35,7 @@ const ID_PREFIX = "fm-";
 
 const PLANETS = ["serpulo", "erekir"];
 // Мета-поля живут только в JS и в bundles, в JSON контента не попадают.
-const META = new Set(["id", "displayName", "description", "descriptionRu"]);
+const META = new Set(["id", "displayName", "description", "descriptionRu", "sprite"]);
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const at = (...p) => path.join(root, ...p);
@@ -88,12 +93,20 @@ async function main() {
       if (!META.has(key)) content[key] = value;
     }
 
-    // Основной спрайт лежит рядом с юнитом: sprites/units/<планета>/<ветка>/<юнит>/
-    const sprite = at("sprites", "units", planet, branch, id, `${contentId}.png`);
+    // Путь к текстуре задан в самом юните, а не выводится из расположения файла.
+    if (!unit.sprite) {
+      throw new Error(`${planet}/${branch}/${id}: нет поля "sprite" с путём к текстуре`);
+    }
+    if (path.basename(unit.sprite) !== `${contentId}.png`) {
+      throw new Error(
+        `${planet}/${branch}/${id}: файл текстуры должен называться ${contentId}.png — ` +
+          `игра ищет текстуру юнита по имени контента (сейчас ${path.basename(unit.sprite)})`,
+      );
+    }
     try {
-      await stat(sprite);
+      await stat(at(unit.sprite));
     } catch {
-      throw new Error(`Нет спрайта sprites/units/${planet}/${branch}/${id}/${contentId}.png`);
+      throw new Error(`${planet}/${branch}/${id}: нет файла текстуры ${unit.sprite}`);
     }
 
     await mkdir(at("content", "units", planet, branch), { recursive: true });

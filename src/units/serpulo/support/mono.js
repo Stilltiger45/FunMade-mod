@@ -13,6 +13,7 @@ export default {
   "displayName": "Mono",
   "description": "Automatically mines copper and lead, depositing it into the core.",
   "descriptionRu": "Самостоятельно добывает медь и свинец и относит их в ядро.",
+  "sprite": "sprites/units/serpulo/support/mono/fm-mono.png",
   "type": "flying",
   "flying": true,
   "drag": 0.06,

@@ -58,7 +58,7 @@
     },
     {
       "type": "BuildWeapon",
-      "name": "build-weapon",
+      "name": "fm-build-weapon",
       "rotate": true,
       "rotateSpeed": 7,
       "x": 3.5,

@@ -13,6 +13,7 @@ export default {
   "displayName": "Spiroct",
   "description": "Fires sapping laser beams at enemy targets, repairing itself in the process. Can step over most terrain.",
   "descriptionRu": "Бьёт ослабляющими лазерами и попутно лечится. Переступает большинство препятствий.",
+  "sprite": "sprites/units/serpulo/legs/spiroct/fm-spiroct.png",
   "type": "legs",
   "speed": 0.54,
   "drag": 0.4,
@@ -29,7 +30,7 @@ export default {
   "shadowElevation": 0.3,
   "weapons": [
     {
-      "name": "spiroct-weapon",
+      "name": "fm-spiroct-weapon",
       "shootY": 4,
       "reload": 14,
       "recoil": 2,
@@ -51,7 +52,7 @@ export default {
       "shootSound": "shootSap"
     },
     {
-      "name": "mount-purple-weapon",
+      "name": "fm-mount-purple-weapon",
       "reload": 18,
       "rotate": true,
       "x": 4,

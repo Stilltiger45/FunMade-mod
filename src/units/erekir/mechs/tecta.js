@@ -13,6 +13,7 @@ export default {
   "displayName": "Tecta",
   "description": "Fires homing plasma missiles at enemy targets. Protects itself with a directional shield. Can step over most terrain.",
   "descriptionRu": "Стреляет самонаводящимися плазменными ракетами и прикрывается направленным щитом. Переступает большинство препятствий.",
+  "sprite": "sprites/units/erekir/mechs/tecta/fm-tecta.png",
   "template": "ErekirUnitType",
   "type": "legs",
   "drag": 0.1,
@@ -57,7 +58,7 @@ export default {
   ],
   "weapons": [
     {
-      "name": "tecta-weapon",
+      "name": "fm-tecta-weapon",
       "mirror": true,
       "top": false,
       "x": 15.5,

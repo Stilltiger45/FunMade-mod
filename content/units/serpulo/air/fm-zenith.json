@@ -18,7 +18,7 @@
   ],
   "weapons": [
     {
-      "name": "zenith-missiles",
+      "name": "fm-zenith-missiles",
       "reload": 40,
       "x": 7,
       "rotate": true,

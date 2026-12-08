@@ -46,7 +46,7 @@
   ],
   "weapons": [
     {
-      "name": "disrupt-weapon",
+      "name": "fm-disrupt-weapon",
       "x": 19.5,
       "y": -2.5,
       "mirror": true,

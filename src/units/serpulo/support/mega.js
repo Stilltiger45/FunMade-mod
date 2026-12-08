@@ -13,6 +13,7 @@ export default {
   "displayName": "Mega",
   "description": "Automatically repairs damaged structures. Capable of carrying blocks and small ground units.",
   "descriptionRu": "Ремонтирует повреждённые постройки. Может переносить блоки и небольших наземных юнитов.",
+  "sprite": "sprites/units/serpulo/support/mega/fm-mega.png",
   "type": "payload",
   "flying": true,
   "mineTier": 3,
@@ -32,7 +33,7 @@ export default {
   "isEnemy": false,
   "weapons": [
     {
-      "name": "heal-weapon-mount",
+      "name": "fm-heal-weapon-mount",
       "reload": 24,
       "x": 8,
       "y": -6,
@@ -50,7 +51,7 @@ export default {
       "shootSound": "shootLaser"
     },
     {
-      "name": "heal-weapon-mount",
+      "name": "fm-heal-weapon-mount",
       "reload": 15,
       "x": 4,
       "y": 5,

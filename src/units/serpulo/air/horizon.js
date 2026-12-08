@@ -13,6 +13,7 @@ export default {
   "displayName": "Horizon",
   "description": "Drops clusters of bombs on enemy ground targets.",
   "descriptionRu": "Сбрасывает серии бомб на наземные цели.",
+  "sprite": "sprites/units/serpulo/air/horizon/fm-horizon.png",
   "type": "flying",
   "flying": true,
   "health": 340,

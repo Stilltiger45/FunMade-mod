@@ -18,20 +18,36 @@ sprites/units/<планета>/<ветка>/<юнит>/        # текстур�
     fm-<юнит>-cell.png, fm-<юнит>-leg.png ...   #   части, стволы, следы
 ```
 
+Путь к текстуре юнит задаёт сам — полем `sprite` в своём JS-файле:
+
+```js
+"sprite": "sprites/units/serpulo/air/flare/fm-flare.png",
+```
+
+Сборка не выводит путь из расположения исходника, а берёт его из этого поля и проверяет,
+что файл есть. Имя файла при этом обязательно совпадает с именем контента
+(`fm-<юнит>.png`) — по нему игра и находит текстуру.
+
 Mindustry читает `content/units` рекурсивно, поэтому вложенные папки планеты/ветки работают
 как обычно; имя контента берётся из имени файла, путь на него не влияет.
 
-Общие текстуры оружия, которые используют несколько юнитов сразу, лежат в
-`sprites/units/weapons/` (например `large-weapon.png` — у Dagger и Mace).
+Все текстуры мода начинаются с `fm-`, чтобы не совпадать с ванильными: одинаковое имя
+с ванилью игра может принять за патч оригинального спрайта. Общие текстуры оружия, которые
+используют несколько юнитов сразу, лежат в `sprites/units/weapons/`
+(например `fm-large-weapon.png` — у Dagger и Mace); имя в поле `weapons[].name` — это имя
+файла без `.png`.
 
 ### Планеты и ветки
 ```
 serpulo/
-├── mechs/     Dagger → Mace → Fortress → Scepter → Reign      (мехи)
-├── legs/      Atrax → Spiroct → Arkyid → Toxopid              (паукообразные)
-├── crawler/   Crawler                                         (юнит-смертник)
-├── air/       Flare → Horizon → Zenith → Antumbra → Eclipse   (авиация)
-└── support/   Mono → Poly → Mega → Quad → Oct                 (поддержка)
+├── mechs/         Dagger → Mace → Fortress → Scepter → Reign      (мехи)
+├── legs/          Atrax → Spiroct → Arkyid → Toxopid              (паукообразные)
+├── crawler/       Crawler                                         (юнит-смертник)
+├── air/           Flare → Horizon → Zenith → Antumbra → Eclipse   (авиация)
+├── support/       Mono → Poly → Mega → Quad → Oct                 (поддержка и строители)
+├── healers/       Nova → Pulsar → Quasar → Vela → Corvus          (мехи-хилиры)
+├── naval/         Risso → Minke → Bryde → Sei → Omura             (боевые корабли)
+└── naval-support/ Retusa → Oxynoe → Cyerce → Aegires → Navanax    (корабли поддержки)
 
 erekir/
 ├── tanks/     Stell → Locus → Precept → Vanquish → Conquer    (танки)
@@ -48,13 +64,15 @@ erekir/
 3. Либо возьмите готовый `content/units/<планета>/<ветка>/fm-<юнит>.json` — он уже собран
    из JS и читается игрой напрямую.
 
-Мета-поля (`id`, `displayName`, `description`, `descriptionRu`) в игру не попадают: из `id`
-получается имя файла контента, а тексты сборка пишет в `bundles/`.
+Мета-поля (`id`, `displayName`, `description`, `descriptionRu`, `sprite`) в игру не попадают:
+из `id` получается имя файла контента, тексты сборка пишет в `bundles/`, а `sprite` —
+подсказка сборке, где лежит текстура юнита.
 
 ## Сборка
 ```
 bun src/build.js
 ```
-Скрипт обходит `src/units/<планета>/<ветка>/*.js`, проверяет уникальность id и наличие
-спрайта `fm-<юнит>.png`, пишет `content/units/<планета>/<ветка>/*.json` и `bundles/*.properties`.
+Скрипт обходит `src/units/<планета>/<ветка>/*.js`, проверяет уникальность id, наличие файла
+из поля `sprite` и то, что он назван `fm-<юнит>.png`, пишет
+`content/units/<планета>/<ветка>/*.json` и `bundles/*.properties`.
 Контент генерируется с нуля, поэтому переименованный или удалённый юнит не останется в моде.

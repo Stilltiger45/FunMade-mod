@@ -13,6 +13,7 @@ export default {
   "displayName": "Obviate",
   "description": "Fires twisting pairs of lightning orbs at enemy targets.",
   "descriptionRu": "Запускает закрученные пары электрических сфер по вражеским целям.",
+  "sprite": "sprites/units/erekir/air/obviate/fm-obviate.png",
   "template": "ErekirUnitType",
   "type": "flying",
   "flying": true,

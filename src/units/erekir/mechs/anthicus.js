@@ -13,6 +13,7 @@ export default {
   "displayName": "Anthicus",
   "description": "Fires long-range homing missiles at enemy targets. Can step over most terrain.",
   "descriptionRu": "Запускает дальнобойные самонаводящиеся ракеты. Переступает большинство препятствий.",
+  "sprite": "sprites/units/erekir/mechs/anthicus/fm-anthicus.png",
   "template": "ErekirUnitType",
   "type": "legs",
   "speed": 0.65,
@@ -39,7 +40,7 @@ export default {
   "shadowElevation": 0.2,
   "weapons": [
     {
-      "name": "anthicus-weapon",
+      "name": "fm-anthicus-weapon",
       "x": 7.25,
       "y": -2.75,
       "shootY": 1.5,

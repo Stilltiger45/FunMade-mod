@@ -9,7 +9,7 @@
   ],
   "weapons": [
     {
-      "name": "flamethrower",
+      "name": "fm-flamethrower",
       "top": false,
       "shootY": 2,
       "reload": 22,

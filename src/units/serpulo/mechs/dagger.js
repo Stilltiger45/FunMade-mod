@@ -13,13 +13,14 @@ export default {
   "displayName": "Dagger",
   "description": "Fires standard bullets at enemy targets.",
   "descriptionRu": "Стреляет обычными пулями по вражеским целям.",
+  "sprite": "sprites/units/serpulo/mechs/dagger/fm-dagger.png",
   "type": "mech",
   "speed": 0.5,
   "hitSize": 8,
   "health": 150,
   "weapons": [
     {
-      "name": "large-weapon",
+      "name": "fm-large-weapon",
       "x": 4,
       "y": 2,
       "reload": 13,

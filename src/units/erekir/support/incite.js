@@ -13,6 +13,7 @@ export default {
   "displayName": "Incite",
   "description": "Builds structures to defend the Citadel core. Repairs structures with a beam. Capable of carrying 2x2 structures.",
   "descriptionRu": "Строит оборону для ядра Citadel, ремонтирует постройки лучом. Может переносить конструкции 2x2.",
+  "sprite": "sprites/units/erekir/support/incite/fm-incite.png",
   "template": "ErekirUnitType",
   "type": "payload",
   "coreUnitDock": true,
@@ -72,7 +73,7 @@ export default {
     },
     {
       "type": "BuildWeapon",
-      "name": "build-weapon",
+      "name": "fm-build-weapon",
       "rotate": true,
       "rotateSpeed": 7,
       "x": 3.5,

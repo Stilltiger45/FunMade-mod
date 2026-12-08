@@ -18,7 +18,7 @@
   ],
   "weapons": [
     {
-      "name": "large-laser-mount",
+      "name": "fm-large-laser-mount",
       "shake": 4,
       "shootY": 9,
       "x": 18,
@@ -45,7 +45,7 @@
       "shootSound": "shootEclipse"
     },
     {
-      "name": "large-artillery",
+      "name": "fm-large-artillery",
       "x": 11,
       "y": 27,
       "rotateSpeed": 2,
@@ -69,7 +69,7 @@
       "shootSound": "shootCyclone"
     },
     {
-      "name": "large-artillery",
+      "name": "fm-large-artillery",
       "y": -13,
       "x": 20,
       "reload": 12,

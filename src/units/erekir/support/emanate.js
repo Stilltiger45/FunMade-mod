@@ -13,6 +13,7 @@ export default {
   "displayName": "Emanate",
   "description": "Builds structures to defend the Acropolis core. Repairs structures with beams. Capable of carrying 2x2 structures.",
   "descriptionRu": "Строит оборону для ядра Acropolis, ремонтирует постройки лучами. Может переносить конструкции 2x2.",
+  "sprite": "sprites/units/erekir/support/emanate/fm-emanate.png",
   "template": "ErekirUnitType",
   "type": "payload",
   "coreUnitDock": true,

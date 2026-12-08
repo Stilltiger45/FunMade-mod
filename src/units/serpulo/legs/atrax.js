@@ -13,6 +13,7 @@ export default {
   "displayName": "Atrax",
   "description": "Fires debilitating orbs of slag at ground targets. Can step over most terrain.",
   "descriptionRu": "Стреляет ослабляющими сгустками шлака по наземным целям. Переступает большинство препятствий.",
+  "sprite": "sprites/units/serpulo/legs/atrax/fm-atrax.png",
   "type": "legs",
   "speed": 0.6,
   "drag": 0.4,
@@ -33,7 +34,7 @@ export default {
   "shadowElevation": 0.2,
   "weapons": [
     {
-      "name": "atrax-weapon",
+      "name": "fm-atrax-weapon",
       "top": false,
       "x": 7,
       "shootY": 3,

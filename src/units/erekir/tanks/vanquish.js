@@ -13,6 +13,7 @@ export default {
   "displayName": "Vanquish",
   "description": "Fires large piercing splitting bullets at enemy targets. Less affected by liquid drag.",
   "descriptionRu": "Стреляет крупными пробивающими снарядами, которые делятся на осколки. Меньше тормозит в жидкости.",
+  "sprite": "sprites/units/erekir/tanks/vanquish/fm-vanquish.png",
   "template": "TankUnitType",
   "type": "tank",
   "hitSize": 28,
@@ -39,7 +40,7 @@ export default {
   ],
   "weapons": [
     {
-      "name": "vanquish-weapon",
+      "name": "fm-vanquish-weapon",
       "reload": 80,
       "shootY": 17.75,
       "shake": 5,
@@ -109,7 +110,7 @@ export default {
       "heatColor": "f9350f"
     },
     {
-      "name": "vanquish-point-weapon",
+      "name": "fm-vanquish-point-weapon",
       "reload": 22,
       "x": 12,
       "y": 8.5,
@@ -141,7 +142,7 @@ export default {
       "shootSound": "shootStell"
     },
     {
-      "name": "vanquish-point-weapon",
+      "name": "fm-vanquish-point-weapon",
       "reload": 27,
       "x": 12,
       "y": -9,

@@ -20,7 +20,7 @@
   ],
   "weapons": [
     {
-      "name": "locus-weapon",
+      "name": "fm-locus-weapon",
       "reload": 18,
       "shootY": 10,
       "recoil": 1,

@@ -13,6 +13,7 @@ export default {
   "displayName": "Zenith",
   "description": "Fires salvos of missiles at enemy targets.",
   "descriptionRu": "Выпускает залпы ракет по вражеским целям.",
+  "sprite": "sprites/units/serpulo/air/zenith/fm-zenith.png",
   "type": "flying",
   "flying": true,
   "health": 700,
@@ -32,7 +33,7 @@ export default {
   ],
   "weapons": [
     {
-      "name": "zenith-missiles",
+      "name": "fm-zenith-missiles",
       "reload": 40,
       "x": 7,
       "rotate": true,

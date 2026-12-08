@@ -13,6 +13,7 @@ export default {
   "displayName": "Mace",
   "description": "Fires streams of flame at enemy targets.",
   "descriptionRu": "Обдаёт вражеские цели потоком пламени.",
+  "sprite": "sprites/units/serpulo/mechs/mace/fm-mace.png",
   "type": "mech",
   "speed": 0.5,
   "hitSize": 10,
@@ -23,7 +24,7 @@ export default {
   ],
   "weapons": [
     {
-      "name": "flamethrower",
+      "name": "fm-flamethrower",
       "top": false,
       "shootY": 2,
       "reload": 22,

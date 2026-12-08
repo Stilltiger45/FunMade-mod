@@ -25,7 +25,7 @@
   "shadowElevation": 0.2,
   "weapons": [
     {
-      "name": "anthicus-weapon",
+      "name": "fm-anthicus-weapon",
       "x": 7.25,
       "y": -2.75,
       "shootY": 1.5,

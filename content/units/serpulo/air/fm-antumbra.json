@@ -17,7 +17,7 @@
   ],
   "weapons": [
     {
-      "name": "missiles-mount",
+      "name": "fm-missiles-mount",
       "y": 8,
       "x": 17,
       "reload": 20,
@@ -43,7 +43,7 @@
       "shootSound": "shootMissile"
     },
     {
-      "name": "missiles-mount",
+      "name": "fm-missiles-mount",
       "y": -8,
       "x": 17,
       "reload": 35,
@@ -69,7 +69,7 @@
       "shootSound": "shootMissile"
     },
     {
-      "name": "large-bullet-mount",
+      "name": "fm-large-bullet-mount",
       "y": 2,
       "x": 10,
       "shootY": 10,

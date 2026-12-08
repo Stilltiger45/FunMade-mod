@@ -15,7 +15,7 @@
   "shadowElevation": 0.3,
   "weapons": [
     {
-      "name": "spiroct-weapon",
+      "name": "fm-spiroct-weapon",
       "shootY": 4,
       "reload": 14,
       "recoil": 2,
@@ -37,7 +37,7 @@
       "shootSound": "shootSap"
     },
     {
-      "name": "mount-purple-weapon",
+      "name": "fm-mount-purple-weapon",
       "reload": 18,
       "rotate": true,
       "x": 4,

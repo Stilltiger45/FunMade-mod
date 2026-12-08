@@ -13,6 +13,7 @@ export default {
   "displayName": "Crawler",
   "description": "Moves toward enemy targets and self-destructs, causing a large explosion.",
   "descriptionRu": "Бежит к вражеским целям и подрывает себя, нанося большой урон по площади.",
+  "sprite": "sprites/units/serpulo/crawler/crawler/fm-crawler.png",
   "type": "mech",
   "controller": "SuicideAI",
   "speed": 1,

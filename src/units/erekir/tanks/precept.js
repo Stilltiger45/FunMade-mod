@@ -13,6 +13,7 @@ export default {
   "displayName": "Precept",
   "description": "Fires piercing cluster bullets at enemy targets. Less affected by liquid drag",
   "descriptionRu": "Бьёт пробивающими кассетными снарядами. Меньше тормозит в жидкости.",
+  "sprite": "sprites/units/erekir/tanks/precept/fm-precept.png",
   "template": "TankUnitType",
   "type": "tank",
   "hitSize": 24,
@@ -45,7 +46,7 @@ export default {
   ],
   "weapons": [
     {
-      "name": "precept-weapon",
+      "name": "fm-precept-weapon",
       "reload": 80,
       "shootY": 16,
       "recoil": 3,

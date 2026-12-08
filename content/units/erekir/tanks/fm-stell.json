@@ -19,7 +19,7 @@
   ],
   "weapons": [
     {
-      "name": "stell-weapon",
+      "name": "fm-stell-weapon",
       "reload": 50,
       "shootY": 4.5,
       "recoil": 1,

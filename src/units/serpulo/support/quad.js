@@ -13,6 +13,7 @@ export default {
   "displayName": "Quad",
   "description": "Drops plasma bombs on ground targets, repairing allied structures and damaging enemy ground targets. Capable of carrying medium-sized ground units.",
   "descriptionRu": "Сбрасывает плазменные бомбы: лечит союзные постройки и жжёт наземных врагов. Может переносить средних наземных юнитов.",
+  "sprite": "sprites/units/serpulo/support/quad/fm-quad.png",
   "type": "payload",
   "armor": 10,
   "health": 6000,

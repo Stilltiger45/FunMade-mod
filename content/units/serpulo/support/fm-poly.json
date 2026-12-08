@@ -23,7 +23,7 @@
   ],
   "weapons": [
     {
-      "name": "poly-weapon",
+      "name": "fm-poly-weapon",
       "top": false,
       "y": -2.5,
       "x": 3.75,

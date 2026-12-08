@@ -25,7 +25,7 @@
   ],
   "weapons": [
     {
-      "name": "vanquish-weapon",
+      "name": "fm-vanquish-weapon",
       "reload": 80,
       "shootY": 17.75,
       "shake": 5,
@@ -95,7 +95,7 @@
       "heatColor": "f9350f"
     },
     {
-      "name": "vanquish-point-weapon",
+      "name": "fm-vanquish-point-weapon",
       "reload": 22,
       "x": 12,
       "y": 8.5,
@@ -127,7 +127,7 @@
       "shootSound": "shootStell"
     },
     {
-      "name": "vanquish-point-weapon",
+      "name": "fm-vanquish-point-weapon",
       "reload": 27,
       "x": 12,
       "y": -9,

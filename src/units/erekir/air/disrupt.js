@@ -13,6 +13,7 @@ export default {
   "displayName": "Disrupt",
   "description": "Fires long-range homing suppression missiles at enemy targets. Suppresses enemy structure repair blocks. Only attacks ground targets.",
   "descriptionRu": "Запускает дальнобойные самонаводящиеся ракеты подавления. Блокирует ремонт вражеских построек. Атакует только наземные цели.",
+  "sprite": "sprites/units/erekir/air/disrupt/fm-disrupt.png",
   "template": "ErekirUnitType",
   "type": "payload",
   "controller": "FlyingFollowAI",
@@ -60,7 +61,7 @@ export default {
   ],
   "weapons": [
     {
-      "name": "disrupt-weapon",
+      "name": "fm-disrupt-weapon",
       "x": 19.5,
       "y": -2.5,
       "mirror": true,

@@ -13,6 +13,7 @@ export default {
   "displayName": "Conquer",
   "description": "Fires large piercing cascades of bullets at enemy targets. Significantly less affected by liquid drag.",
   "descriptionRu": "Обрушивает каскад крупных пробивающих снарядов. Заметно меньше тормозит в жидкости.",
+  "sprite": "sprites/units/erekir/tanks/conquer/fm-conquer.png",
   "template": "TankUnitType",
   "type": "tank",
   "hitSize": 46,
@@ -50,7 +51,7 @@ export default {
   ],
   "weapons": [
     {
-      "name": "conquer-weapon",
+      "name": "fm-conquer-weapon",
       "reload": 100,
       "shootY": 32.5,
       "shake": 5,

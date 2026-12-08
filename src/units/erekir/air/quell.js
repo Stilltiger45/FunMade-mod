@@ -13,6 +13,7 @@ export default {
   "displayName": "Quell",
   "description": "Fires long-range homing missiles with unstable plasma shielding at enemy targets. Suppresses enemy structure repair blocks. Only attacks ground targets.",
   "descriptionRu": "Запускает дальнобойные самонаводящиеся ракеты с нестабильной плазменной защитой и подавляет ремонтные постройки врага. Атакует только наземные цели.",
+  "sprite": "sprites/units/erekir/air/quell/fm-quell.png",
   "template": "ErekirUnitType",
   "type": "payload",
   "controller": "FlyingFollowAI",
@@ -40,7 +41,7 @@ export default {
   ],
   "weapons": [
     {
-      "name": "quell-weapon",
+      "name": "fm-quell-weapon",
       "x": 12.75,
       "y": 1.25,
       "rotate": true,

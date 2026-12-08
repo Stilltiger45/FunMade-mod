@@ -13,6 +13,7 @@ export default {
   "displayName": "Quell Missile",
   "description": "Plasma missile launched by the Quell.",
   "descriptionRu": "Плазменная ракета, которую запускает Quell.",
+  "sprite": "sprites/units/erekir/air/quell-missile/fm-quell-missile.png",
   "template": "MissileUnitType",
   "targetAir": false,
   "speed": 4.3,

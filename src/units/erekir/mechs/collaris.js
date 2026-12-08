@@ -13,6 +13,7 @@ export default {
   "displayName": "Collaris",
   "description": "Fires long-range fragmenting artillery at enemy targets. Can step over most terrain.",
   "descriptionRu": "Бьёт дальнобойной артиллерией, рассыпающейся осколками. Переступает большинство препятствий.",
+  "sprite": "sprites/units/erekir/mechs/collaris/fm-collaris.png",
   "template": "ErekirUnitType",
   "type": "legs",
   "drag": 0.1,
@@ -44,7 +45,7 @@ export default {
   "targetAir": false,
   "weapons": [
     {
-      "name": "collaris-weapon",
+      "name": "fm-collaris-weapon",
       "mirror": true,
       "rotationLimit": 30,
       "rotateSpeed": 0.4,

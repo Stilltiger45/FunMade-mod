@@ -5,7 +5,7 @@
   "health": 150,
   "weapons": [
     {
-      "name": "large-weapon",
+      "name": "fm-large-weapon",
       "x": 4,
       "y": 2,
       "reload": 13,

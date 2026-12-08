@@ -18,7 +18,7 @@
   "isEnemy": false,
   "weapons": [
     {
-      "name": "heal-weapon-mount",
+      "name": "fm-heal-weapon-mount",
       "reload": 24,
       "x": 8,
       "y": -6,
@@ -36,7 +36,7 @@
       "shootSound": "shootLaser"
     },
     {
-      "name": "heal-weapon-mount",
+      "name": "fm-heal-weapon-mount",
       "reload": 15,
       "x": 4,
       "y": 5,

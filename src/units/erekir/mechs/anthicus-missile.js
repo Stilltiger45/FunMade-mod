@@ -13,6 +13,7 @@ export default {
   "displayName": "Anthicus Missile",
   "description": "Homing missile launched by the Anthicus.",
   "descriptionRu": "Самонаводящаяся ракета, которую запускает Anthicus.",
+  "sprite": "sprites/units/erekir/mechs/anthicus-missile/fm-anthicus-missile.png",
   "template": "MissileUnitType",
   "speed": 3.35,
   "maxRange": 6,

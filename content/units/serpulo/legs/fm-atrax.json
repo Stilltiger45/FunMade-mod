@@ -19,7 +19,7 @@
   "shadowElevation": 0.2,
   "weapons": [
     {
-      "name": "atrax-weapon",
+      "name": "fm-atrax-weapon",
       "top": false,
       "x": 7,
       "shootY": 3,
