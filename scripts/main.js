@@ -11,7 +11,15 @@
 // Доступные по имени Java-классы: Effect, Draw, Fill, Lines, Drawf, Mathf,
 // Color, Vars.
 //
-// Имя юнита в контенте — без префикса fm- (fm-oxynoe.json → "oxynoe").
+// Имя юнита в контенте: Mindustry сам добавляет к контенту мода имя мода,
+// поэтому fm-oxynoe.json называется в игре "<имя мода>-fm-oxynoe"
+// (ContentParser префиксует так же имена оружия и ссылки на контент).
+// Искать по короткому имени нельзя — можно попасть в ванильный юнит
+// с таким же названием, поэтому ниже ищем по суффиксу "-fm-<id>".
+//
+// И главное: скрипты мода грузятся ДО контента мода (в ClientLauncher сначала
+// mods.loadScripts(), потом content.createModContent()), так что на верхнем
+// уровне юнитов мода ещё нет. Привязку делаем по ContentInitEvent.
 
 const FM_HEAL = Color.valueOf("98ffa9");
 const FM_WHITE = Color.valueOf("ffffff");
@@ -102,29 +110,48 @@ fmNavanaxHit.init();
 
 /* ---------------- привязка эффектов к юнитам ---------------- */
 
-const fmLocus = Vars.content.unit("locus");
-if (fmLocus != null) {
-  fmLocus.weapons.get(0).bullet.shootEffect = fmLocusShoot;
-  print("Locus rail muzzle effect applied");
-} else {
-  print("locus not found, rail muzzle effect skipped");
+// Юнит мода по id: fm-oxynoe.json → "<имя мода>-fm-oxynoe". Раскладываем
+// оружие в обычный JS-массив: прямую индексацию Seq в Rhino лучше не трогать.
+function fmWeapons(unit){
+  const list = [];
+  unit.weapons.each(cons(w => list.push(w)));
+  return list;
 }
 
-const fmOxynoe = Vars.content.unit("oxynoe");
-if (fmOxynoe != null) {
-  // оружие 0 — плазменное пламя, оружие 1 — точечная защита
-  fmOxynoe.weapons.get(0).bullet.shootEffect = fmOxynoeShoot;
-  print("Oxynoe flame effect applied");
-} else {
-  print("oxynoe not found, flame effect skipped");
+function fmApplyEffects(){
+  let foundLocus = false, foundOxynoe = false, foundNavanax = false;
+
+  Vars.content.units().each(cons(unit => {
+    const name = String(unit.name);
+
+    if (name.endsWith("-fm-locus")) {
+      const weapons = fmWeapons(unit);
+      if (weapons.length > 0) {
+        weapons[0].bullet.shootEffect = fmLocusShoot;
+        foundLocus = true;
+      }
+    } else if (name.endsWith("-fm-oxynoe")) {
+      // оружие 0 — плазменное пламя, оружие 1 — точечная защита
+      const weapons = fmWeapons(unit);
+      if (weapons.length > 0) {
+        weapons[0].bullet.shootEffect = fmOxynoeShoot;
+        foundOxynoe = true;
+      }
+    } else if (name.endsWith("-fm-navanax")) {
+      // оружие 0 — ЭМИ-пушка, остальные — лазерные турели
+      const weapons = fmWeapons(unit);
+      if (weapons.length > 0) {
+        weapons[0].bullet.trailEffect = fmNavanaxTrail;
+        weapons[0].bullet.hitEffect = fmNavanaxHit;
+        foundNavanax = true;
+      }
+    }
+  }));
+
+  print((foundLocus ? "Locus rail muzzle effect applied" : "locus not found, rail muzzle effect skipped"));
+  print((foundOxynoe ? "Oxynoe flame effect applied" : "oxynoe not found, flame effect skipped"));
+  print((foundNavanax ? "Navanax EMP effects applied" : "navanax not found, EMP effects skipped"));
 }
 
-const fmNavanax = Vars.content.unit("navanax");
-if (fmNavanax != null) {
-  const emp = fmNavanax.weapons.get(0).bullet;
-  emp.trailEffect = fmNavanaxTrail;
-  emp.hitEffect = fmNavanaxHit;
-  print("Navanax EMP effects applied");
-} else {
-  print("navanax not found, EMP effects skipped");
-}
+// Контент мода существует только к этому моменту.
+Events.on(EventType.ContentInitEvent, cons(e => fmApplyEffects()));
