@@ -1,7 +1,7 @@
 {
   "type": "flying",
   "flying": true,
-  "health": 700,
+  "health": 840,
   "speed": 1.7,
   "accel": 0.04,
   "drag": 0.016,
@@ -31,7 +31,7 @@
       "bullet": {
         "type": "MissileBulletType",
         "speed": 3,
-        "damage": 14,
+        "damage": 16.8,
         "width": 8,
         "height": 8,
         "shrinkY": 0,
@@ -39,7 +39,7 @@
         "homingRange": 60,
         "scaleKeepVelocity": true,
         "splashDamageRadius": 25,
-        "splashDamage": 15,
+        "splashDamage": 18,
         "lifetime": 50,
         "weaveScale": 6,
         "weaveMag": 1,

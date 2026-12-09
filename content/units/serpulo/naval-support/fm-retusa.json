@@ -3,7 +3,7 @@
   "speed": 0.9,
   "drag": 0.14,
   "hitSize": 11,
-  "health": 270,
+  "health": 324,
   "accel": 0.4,
   "rotateSpeed": 5,
   "trailLength": 20,
@@ -43,7 +43,7 @@
       "bullet": {
         "type": "LaserBoltBulletType",
         "speed": 5.2,
-        "damage": 12,
+        "damage": 14.4,
         "lifetime": 30,
         "healPercent": 5.5,
         "collidesTeam": true,
@@ -102,7 +102,7 @@
         "trailColor": "98ffa9",
         "trailWidth": 3,
         "trailLength": 8,
-        "splashDamage": 40,
+        "splashDamage": 48,
         "splashDamageRadius": 32
       }
     }

@@ -1,6 +1,6 @@
 {
   "type": "naval",
-  "health": 20000,
+  "health": 24000,
   "speed": 0.65,
   "drag": 0.17,
   "hitSize": 58,
@@ -41,7 +41,7 @@
         "timeIncrease": 3,
         "timeDuration": 1200,
         "powerDamageScl": 3,
-        "damage": 110,
+        "damage": 132,
         "hitColor": "98ffa9",
         "lightColor": "98ffa9",
         "lightRadius": 70,
@@ -59,7 +59,7 @@
         "trailWidth": 6,
         "trailColor": "98ffa9",
         "trailInterval": 3,
-        "splashDamage": 110,
+        "splashDamage": 132,
         "splashDamageRadius": 100,
         "hitShake": 4,
         "trailRotation": true,
@@ -90,7 +90,7 @@
       "bullet": {
         "type": "ContinuousLaserBulletType",
         "maxRange": 90,
-        "damage": 27,
+        "damage": 32.4,
         "length": 95,
         "hitEffect": "hitMeltHeal",
         "drawSize": 200,
@@ -136,7 +136,7 @@
       "bullet": {
         "type": "ContinuousLaserBulletType",
         "maxRange": 90,
-        "damage": 27,
+        "damage": 32.4,
         "length": 95,
         "hitEffect": "hitMeltHeal",
         "drawSize": 200,
@@ -182,7 +182,7 @@
       "bullet": {
         "type": "ContinuousLaserBulletType",
         "maxRange": 90,
-        "damage": 27,
+        "damage": 32.4,
         "length": 95,
         "hitEffect": "hitMeltHeal",
         "drawSize": 200,
@@ -228,7 +228,7 @@
       "bullet": {
         "type": "ContinuousLaserBulletType",
         "maxRange": 90,
-        "damage": 27,
+        "damage": 32.4,
         "length": 95,
         "hitEffect": "hitMeltHeal",
         "drawSize": 200,

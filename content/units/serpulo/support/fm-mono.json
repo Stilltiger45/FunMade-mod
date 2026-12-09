@@ -4,7 +4,7 @@
   "drag": 0.06,
   "accel": 0.12,
   "speed": 1.5,
-  "health": 100,
+  "health": 120,
   "engineSize": 1.8,
   "engineOffset": 5.7,
   "range": 50,

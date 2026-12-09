@@ -3,7 +3,7 @@
   "speed": 0.36,
   "hitSize": 22,
   "rotateSpeed": 2.1,
-  "health": 9000,
+  "health": 10800,
   "armor": 20,
   "singleTarget": true,
   "drownTimeMultiplier": 1.5,
@@ -34,7 +34,7 @@
       "bullet": {
         "type": "BasicBulletType",
         "speed": 8,
-        "damage": 70,
+        "damage": 84,
         "width": 11,
         "height": 20,
         "lifetime": 27,
@@ -46,7 +46,7 @@
         "bulletInterval": 4,
         "intervalBullet": {
           "type": "LightningBulletType",
-          "damage": 5,
+          "damage": 6,
           "lightningLength": 3,
           "lightningLengthRand": 4,
           "lightningColor": "f3e979",
@@ -70,7 +70,7 @@
       "bullet": {
         "type": "BasicBulletType",
         "speed": 12,
-        "damage": 20,
+        "damage": 24,
         "width": 4.5,
         "height": 35,
         "lifetime": 17.33,
@@ -90,7 +90,7 @@
       "bullet": {
         "type": "BasicBulletType",
         "speed": 12,
-        "damage": 20,
+        "damage": 24,
         "width": 4.5,
         "height": 35,
         "lifetime": 17.33,

@@ -1,6 +1,6 @@
 {
   "type": "naval",
-  "health": 560,
+  "health": 672,
   "speed": 0.83,
   "drag": 0.14,
   "hitSize": 14,
@@ -43,7 +43,7 @@
       "bullet": {
         "type": "BulletType",
         "speed": 3.4,
-        "damage": 23,
+        "damage": 27.6,
         "healPercent": 1.5,
         "collidesTeam": true,
         "ammoMultiplier": 3,
@@ -74,7 +74,7 @@
         "shootEffect": "sparkShoot",
         "hitEffect": "pointHit",
         "maxRange": 100,
-        "damage": 17
+        "damage": 20.4
       }
     }
   ]

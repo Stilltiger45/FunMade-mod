@@ -1,7 +1,7 @@
 {
   "type": "flying",
   "flying": true,
-  "health": 340,
+  "health": 408,
   "speed": 1.65,
   "accel": 0.08,
   "drag": 0.03,
@@ -32,8 +32,8 @@
       "bullet": {
         "type": "BombBulletType",
         "speed": 0.7,
-        "damage": 13.5,
-        "splashDamage": 27,
+        "damage": 16.2,
+        "splashDamage": 32.4,
         "splashDamageRadius": 25,
         "width": 10,
         "height": 14,

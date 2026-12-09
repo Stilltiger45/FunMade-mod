@@ -5,7 +5,7 @@
   "drag": 0.1,
   "hitSize": 14,
   "rotateSpeed": 3,
-  "health": 1100,
+  "health": 1320,
   "armor": 5,
   "stepShake": 0,
   "legCount": 4,
@@ -35,11 +35,11 @@
       "bullet": {
         "type": "BasicBulletType",
         "speed": 3.5,
-        "damage": 30,
+        "damage": 36,
         "width": 7.5,
         "height": 10,
         "lifetime": 40,
-        "splashDamage": 43,
+        "splashDamage": 51.6,
         "splashDamageRadius": 30,
         "ammoMultiplier": 2,
         "backColor": "8ca9e8",
@@ -91,7 +91,7 @@
       "bullet": {
         "type": "BulletType",
         "maxRange": 100,
-        "damage": 38,
+        "damage": 45.6,
         "shootSound": "shootLaser",
         "shootEffect": "sparkShoot",
         "hitEffect": "pointHit"

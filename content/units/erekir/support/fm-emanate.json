@@ -20,7 +20,7 @@
   "rotateSpeed": 8,
   "accel": 0.08,
   "itemCapacity": 110,
-  "health": 700,
+  "health": 840,
   "armor": 3,
   "hitSize": 12,
   "buildBeamOffset": 8,

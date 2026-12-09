@@ -14,7 +14,7 @@
   "lowAltitude": true,
   "riseSpeed": 0.02,
   "descentSpeed": 0.02,
-  "health": 8200,
+  "health": 9840,
   "armor": 16,
   "canBoost": true,
   "mechLandShake": 4,
@@ -47,7 +47,7 @@
       "cooldownTime": 200,
       "bullet": {
         "type": "ContinuousLaserBulletType",
-        "damage": 35,
+        "damage": 42,
         "length": 180,
         "hitEffect": "hitMeltHeal",
         "drawSize": 420,

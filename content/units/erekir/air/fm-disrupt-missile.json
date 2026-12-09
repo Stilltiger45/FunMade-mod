@@ -3,7 +3,7 @@
   "targetAir": false,
   "speed": 4.6,
   "maxRange": 5,
-  "health": 70,
+  "health": 84,
   "homingDelay": 10,
   "lowAltitude": true,
   "engineSize": 3,
@@ -22,7 +22,7 @@
       "shootOnDeathEffect": "massiveExplosion",
       "bullet": {
         "type": "ExplosionBulletType",
-        "splashDamage": 140,
+        "splashDamage": 168,
         "splashDamageRadius": 25,
         "collidesAir": false,
         "suppressionRange": 140,

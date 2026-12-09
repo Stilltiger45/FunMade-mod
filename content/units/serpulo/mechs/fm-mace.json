@@ -2,7 +2,7 @@
   "type": "mech",
   "speed": 0.5,
   "hitSize": 10,
-  "health": 550,
+  "health": 660,
   "armor": 4,
   "immunities": [
     "burning"
@@ -17,7 +17,7 @@
       "bullet": {
         "type": "BulletType",
         "speed": 4.2,
-        "damage": 74,
+        "damage": 88.8,
         "ammoMultiplier": 3,
         "hitSize": 7,
         "lifetime": 13,

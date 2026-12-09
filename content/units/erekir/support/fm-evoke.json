@@ -20,7 +20,7 @@
   "rotateSpeed": 7,
   "accel": 0.09,
   "itemCapacity": 60,
-  "health": 300,
+  "health": 360,
   "armor": 1,
   "hitSize": 9,
   "engineSize": 0,

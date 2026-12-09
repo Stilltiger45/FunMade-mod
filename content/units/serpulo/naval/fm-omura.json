@@ -1,6 +1,6 @@
 {
   "type": "naval",
-  "health": 22000,
+  "health": 26400,
   "speed": 0.62,
   "drag": 0.18,
   "hitSize": 58,
@@ -41,7 +41,7 @@
         "pointEffect": "railTrail",
         "hitEffect": "massiveExplosion",
         "smokeEffect": "shootBig2",
-        "damage": 1250,
+        "damage": 1500,
         "pierceDamageFactor": 0.5
       }
     }

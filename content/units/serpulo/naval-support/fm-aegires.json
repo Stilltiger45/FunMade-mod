@@ -1,6 +1,6 @@
 {
   "type": "naval",
-  "health": 12000,
+  "health": 14400,
   "armor": 12,
   "speed": 0.7,
   "drag": 0.17,
@@ -24,7 +24,7 @@
   "abilities": [
     {
       "type": "EnergyFieldAbility",
-      "damage": 40,
+      "damage": 48,
       "reload": 65,
       "range": 180,
       "statusDuration": 360,
@@ -47,7 +47,7 @@
         "shootEffect": "sparkShoot",
         "hitEffect": "pointHit",
         "maxRange": 180,
-        "damage": 30
+        "damage": 36
       }
     },
     {
@@ -63,7 +63,7 @@
         "shootEffect": "sparkShoot",
         "hitEffect": "pointHit",
         "maxRange": 180,
-        "damage": 30
+        "damage": 36
       }
     }
   ]

@@ -5,7 +5,7 @@
   "treadPullOffset": 5,
   "speed": 0.7,
   "rotateSpeed": 2.6,
-  "health": 2100,
+  "health": 2520,
   "armor": 8,
   "itemCapacity": 0,
   "floorMultiplier": 0.8,
@@ -38,7 +38,7 @@
       "bullet": {
         "type": "LaserBulletType",
         "length": 160,
-        "damage": 48,
+        "damage": 57.6,
         "width": 4,
         "lengthFalloff": 0,
         "sideLength": 0,

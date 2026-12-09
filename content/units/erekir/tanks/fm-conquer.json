@@ -4,7 +4,7 @@
   "hitSize": 46,
   "treadPullOffset": 1,
   "speed": 0.48,
-  "health": 22000,
+  "health": 26400,
   "armor": 26,
   "crushDamage": 5,
   "rotateSpeed": 0.8,
@@ -54,7 +54,7 @@
         "type": "BasicBulletType",
         "sprite": "missile-large",
         "speed": 8,
-        "damage": 360,
+        "damage": 432,
         "width": 12,
         "height": 20,
         "lifetime": 35,
@@ -91,7 +91,7 @@
           {
             "type": "BasicBulletType",
             "speed": 1.7333,
-            "damage": 60,
+            "damage": 72,
             "drag": 0.002,
             "width": 12,
             "height": 11,
@@ -109,7 +109,7 @@
             "trailLength": 7,
             "weaveScale": 2.5,
             "weaveMag": 3.5667,
-            "splashDamage": 65,
+            "splashDamage": 78,
             "splashDamageRadius": 30,
             "despawnEffect": {
               "type": "ExplosionEffect",
@@ -132,7 +132,7 @@
           {
             "type": "BasicBulletType",
             "speed": 1.7333,
-            "damage": 60,
+            "damage": 72,
             "drag": 0.002,
             "width": 12,
             "height": 11,
@@ -150,7 +150,7 @@
             "trailLength": 7,
             "weaveScale": 2.5,
             "weaveMag": -3.5667,
-            "splashDamage": 65,
+            "splashDamage": 78,
             "splashDamageRadius": 30,
             "despawnEffect": {
               "type": "ExplosionEffect",
@@ -172,7 +172,7 @@
           {
             "type": "BasicBulletType",
             "speed": 3.0667,
-            "damage": 60,
+            "damage": 72,
             "drag": 0.002,
             "width": 12,
             "height": 11,
@@ -190,7 +190,7 @@
             "trailLength": 7,
             "weaveScale": 2.9167,
             "weaveMag": 3.2333,
-            "splashDamage": 65,
+            "splashDamage": 78,
             "splashDamageRadius": 30,
             "despawnEffect": {
               "type": "ExplosionEffect",
@@ -212,7 +212,7 @@
           {
             "type": "BasicBulletType",
             "speed": 3.0667,
-            "damage": 60,
+            "damage": 72,
             "drag": 0.002,
             "width": 12,
             "height": 11,
@@ -230,7 +230,7 @@
             "trailLength": 7,
             "weaveScale": 2.9167,
             "weaveMag": -3.2333,
-            "splashDamage": 65,
+            "splashDamage": 78,
             "splashDamageRadius": 30,
             "despawnEffect": {
               "type": "ExplosionEffect",
@@ -252,7 +252,7 @@
           {
             "type": "BasicBulletType",
             "speed": 4.4,
-            "damage": 60,
+            "damage": 72,
             "drag": 0.002,
             "width": 12,
             "height": 11,
@@ -270,7 +270,7 @@
             "trailLength": 7,
             "weaveScale": 3.3333,
             "weaveMag": 2.9,
-            "splashDamage": 65,
+            "splashDamage": 78,
             "splashDamageRadius": 30,
             "despawnEffect": {
               "type": "ExplosionEffect",
@@ -292,7 +292,7 @@
           {
             "type": "BasicBulletType",
             "speed": 4.4,
-            "damage": 60,
+            "damage": 72,
             "drag": 0.002,
             "width": 12,
             "height": 11,
@@ -310,7 +310,7 @@
             "trailLength": 7,
             "weaveScale": 3.3333,
             "weaveMag": -2.9,
-            "splashDamage": 65,
+            "splashDamage": 78,
             "splashDamageRadius": 30,
             "despawnEffect": {
               "type": "ExplosionEffect",
@@ -332,7 +332,7 @@
           {
             "type": "BasicBulletType",
             "speed": 5.7333,
-            "damage": 60,
+            "damage": 72,
             "drag": 0.002,
             "width": 12,
             "height": 11,
@@ -350,7 +350,7 @@
             "trailLength": 7,
             "weaveScale": 3.75,
             "weaveMag": 2.5667,
-            "splashDamage": 65,
+            "splashDamage": 78,
             "splashDamageRadius": 30,
             "despawnEffect": {
               "type": "ExplosionEffect",
@@ -372,7 +372,7 @@
           {
             "type": "BasicBulletType",
             "speed": 5.7333,
-            "damage": 60,
+            "damage": 72,
             "drag": 0.002,
             "width": 12,
             "height": 11,
@@ -390,7 +390,7 @@
             "trailLength": 7,
             "weaveScale": 3.75,
             "weaveMag": -2.5667,
-            "splashDamage": 65,
+            "splashDamage": 78,
             "splashDamageRadius": 30,
             "despawnEffect": {
               "type": "ExplosionEffect",
@@ -412,7 +412,7 @@
           {
             "type": "BasicBulletType",
             "speed": 7.0667,
-            "damage": 60,
+            "damage": 72,
             "drag": 0.002,
             "width": 12,
             "height": 11,
@@ -430,7 +430,7 @@
             "trailLength": 7,
             "weaveScale": 4.1667,
             "weaveMag": 2.2333,
-            "splashDamage": 65,
+            "splashDamage": 78,
             "splashDamageRadius": 30,
             "despawnEffect": {
               "type": "ExplosionEffect",
@@ -452,7 +452,7 @@
           {
             "type": "BasicBulletType",
             "speed": 7.0667,
-            "damage": 60,
+            "damage": 72,
             "drag": 0.002,
             "width": 12,
             "height": 11,
@@ -470,7 +470,7 @@
             "trailLength": 7,
             "weaveScale": 4.1667,
             "weaveMag": -2.2333,
-            "splashDamage": 65,
+            "splashDamage": 78,
             "splashDamageRadius": 30,
             "despawnEffect": {
               "type": "ExplosionEffect",
@@ -492,7 +492,7 @@
           {
             "type": "BasicBulletType",
             "speed": 8.4,
-            "damage": 60,
+            "damage": 72,
             "drag": 0.002,
             "width": 12,
             "height": 11,
@@ -510,7 +510,7 @@
             "trailLength": 7,
             "weaveScale": 4.5833,
             "weaveMag": 1.9,
-            "splashDamage": 65,
+            "splashDamage": 78,
             "splashDamageRadius": 30,
             "despawnEffect": {
               "type": "ExplosionEffect",
@@ -532,7 +532,7 @@
           {
             "type": "BasicBulletType",
             "speed": 8.4,
-            "damage": 60,
+            "damage": 72,
             "drag": 0.002,
             "width": 12,
             "height": 11,
@@ -550,7 +550,7 @@
             "trailLength": 7,
             "weaveScale": 4.5833,
             "weaveMag": -1.9,
-            "splashDamage": 65,
+            "splashDamage": 78,
             "splashDamageRadius": 30,
             "despawnEffect": {
               "type": "ExplosionEffect",

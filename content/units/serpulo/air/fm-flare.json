@@ -4,7 +4,7 @@
   "speed": 2.7,
   "accel": 0.08,
   "drag": 0.04,
-  "health": 70,
+  "health": 84,
   "engineOffset": 5.75,
   "hitSize": 9,
   "itemCapacity": 10,
@@ -30,7 +30,7 @@
       "bullet": {
         "type": "BasicBulletType",
         "speed": 2.5,
-        "damage": 9,
+        "damage": 10.8,
         "inaccuracy": 4,
         "width": 7,
         "height": 9,

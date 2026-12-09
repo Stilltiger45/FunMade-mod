@@ -3,7 +3,7 @@
   "speed": 0.4,
   "hitSize": 30,
   "rotateSpeed": 1.65,
-  "health": 24000,
+  "health": 28800,
   "armor": 30,
   "weapons": [
     {
@@ -18,13 +18,13 @@
       "bullet": {
         "type": "BasicBulletType",
         "speed": 13,
-        "damage": 80,
+        "damage": 96,
         "pierce": true,
         "pierceCap": 10,
         "width": 14,
         "height": 33,
         "lifetime": 15,
-        "splashDamage": 18,
+        "splashDamage": 21.6,
         "splashDamageRadius": 13,
         "fragBullets": 3,
         "fragLifeMin": 0,
@@ -32,14 +32,14 @@
         "fragBullet": {
           "type": "BasicBulletType",
           "speed": 9,
-          "damage": 20,
+          "damage": 24,
           "width": 10,
           "height": 10,
           "pierce": true,
           "pierceBuilding": true,
           "pierceCap": 3,
           "lifetime": 20,
-          "splashDamage": 15,
+          "splashDamage": 18,
           "splashDamageRadius": 10,
           "hitEffect": "flakExplosion"
         },

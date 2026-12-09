@@ -2,7 +2,7 @@
   "type": "payload",
   "controller": "DefenderAI",
   "armor": 20,
-  "health": 24000,
+  "health": 28800,
   "speed": 0.8,
   "rotateSpeed": 1,
   "accel": 0.04,

@@ -2,7 +2,7 @@
   "type": "mech",
   "mineTier": 3,
   "boostMultiplier": 2,
-  "health": 640,
+  "health": 768,
   "buildSpeed": 1.1,
   "canBoost": true,
   "armor": 9,
@@ -38,7 +38,7 @@
       "shootSound": "shootLancer",
       "bullet": {
         "type": "LaserBulletType",
-        "damage": 45,
+        "damage": 54,
         "recoil": 0,
         "sideAngle": 45,
         "sideWidth": 1,

@@ -3,7 +3,7 @@
   "speed": 3.35,
   "maxRange": 6,
   "lifetime": 100,
-  "health": 55,
+  "health": 66,
   "lowAltitude": true,
   "outlineColor": "2d2f39",
   "trailColor": "8ca9e8",
@@ -19,7 +19,7 @@
       "shootOnDeathEffect": "massiveExplosion",
       "bullet": {
         "type": "ExplosionBulletType",
-        "splashDamage": 140,
+        "splashDamage": 168,
         "splashDamageRadius": 25,
         "collidesAir": false,
         "shootEffect": [

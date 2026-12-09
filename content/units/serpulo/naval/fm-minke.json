@@ -1,6 +1,6 @@
 {
   "type": "naval",
-  "health": 600,
+  "health": 720,
   "speed": 0.9,
   "drag": 0.15,
   "hitSize": 13,
@@ -30,14 +30,14 @@
       "bullet": {
         "type": "FlakBulletType",
         "speed": 4.2,
-        "damage": 3,
+        "damage": 3.6,
         "lifetime": 52.5,
         "ammoMultiplier": 4,
         "shootEffect": "shootSmall",
         "width": 6,
         "height": 8,
         "hitEffect": "flakExplosion",
-        "splashDamage": 40.5,
+        "splashDamage": 48.6,
         "splashDamageRadius": 15
       }
     },
@@ -56,7 +56,7 @@
         "type": "ArtilleryBulletType",
         "sprite": "shell",
         "speed": 3,
-        "damage": 20,
+        "damage": 24,
         "hitEffect": "flakExplosion",
         "knockback": 0.8,
         "lifetime": 73.5,
@@ -64,7 +64,7 @@
         "height": 11,
         "collidesTiles": false,
         "splashDamageRadius": 22.5,
-        "splashDamage": 40
+        "splashDamage": 48
       }
     }
   ]

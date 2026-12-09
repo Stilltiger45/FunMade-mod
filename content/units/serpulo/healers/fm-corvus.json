@@ -1,7 +1,7 @@
 {
   "type": "legs",
   "hitSize": 29,
-  "health": 18000,
+  "health": 21600,
   "armor": 14,
   "stepShake": 1.5,
   "rotateSpeed": 1.5,
@@ -42,7 +42,7 @@
       "bullet": {
         "type": "LaserBulletType",
         "length": 460,
-        "damage": 560,
+        "damage": 672,
         "width": 75,
         "lifetime": 65,
         "lightningSpacing": 35,

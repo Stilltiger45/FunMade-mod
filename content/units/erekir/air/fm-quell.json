@@ -8,7 +8,7 @@
   "speed": 1.1,
   "rotateSpeed": 3.2,
   "accel": 0.1,
-  "health": 6000,
+  "health": 7200,
   "armor": 4,
   "hitSize": 36,
   "payloadCapacity": 1024,

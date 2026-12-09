@@ -5,7 +5,7 @@
   "hitSize": 13,
   "rotateSpeed": 3,
   "targetAir": false,
-  "health": 600,
+  "health": 720,
   "armor": 3,
   "immunities": [
     "burning",
@@ -28,7 +28,7 @@
       "bullet": {
         "type": "LiquidBulletType",
         "liquid": "slag",
-        "damage": 13,
+        "damage": 15.6,
         "speed": 2.5,
         "drag": 0.009,
         "lifetime": 57,

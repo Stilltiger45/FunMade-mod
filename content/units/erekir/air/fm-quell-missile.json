@@ -4,7 +4,7 @@
   "speed": 4.3,
   "maxRange": 6,
   "lifetime": 84,
-  "health": 45,
+  "health": 54,
   "outlineColor": "2d2f39",
   "trailColor": "6d56bf",
   "engineColor": "6d56bf",
@@ -19,7 +19,7 @@
       "shootOnDeathEffect": "massiveExplosion",
       "bullet": {
         "type": "ExplosionBulletType",
-        "splashDamage": 110,
+        "splashDamage": 132,
         "splashDamageRadius": 25,
         "collidesAir": false,
         "shootEffect": {

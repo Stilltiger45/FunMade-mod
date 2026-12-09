@@ -8,7 +8,7 @@
   "speed": 1.8,
   "rotateSpeed": 5,
   "accel": 0.09,
-  "health": 600,
+  "health": 720,
   "armor": 1,
   "hitSize": 11,
   "engineOffset": 7,
@@ -45,7 +45,7 @@
       "bullet": {
         "type": "BasicBulletType",
         "speed": 5,
-        "damage": 16,
+        "damage": 19.2,
         "homingPower": 0.19,
         "homingDelay": 4,
         "width": 7,
