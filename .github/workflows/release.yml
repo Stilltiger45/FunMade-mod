@@ -1,8 +1,9 @@
 name: Release
 
-# Собирает контент из JS-исходников и прикладывает zip мода к релизу.
-# Достаточно запушить тег (например v1.1) — релиз и архив появятся сами:
-#   git tag v1.1 && git push origin v1.1
+# Собирает zip мода и прикладывает его к релизу.
+# Достаточно запушить тег — релиз и архив появятся сами:
+#   git tag v2.0-alpha && git push origin v2.0-alpha
+# Теги с alpha/beta/rc в имени выходят как пре-релиз.
 
 on:
   push:
@@ -19,23 +20,13 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
-      - name: Set up Bun
-        uses: oven-sh/setup-bun@v2
-        with:
-          bun-version: latest
-
-      # Генератор проверяет, что у каждого юнита есть спрайт, и пишет
-      # content/units/*.json + bundles/*.properties. При ошибке шаг падает.
-      - name: Build content and bundles
-        run: bun src/build.js
-
       # Тот же состав, что и в ручной сборке: папка FunMade-Mod/ с mod.hjson
       # в корне архива. .git и .github внутрь не попадают.
       - name: Package mod zip
         run: |
           set -euo pipefail
           mkdir -p dist/FunMade-Mod
-          cp -r mod.hjson package.json content sprites bundles src dist/FunMade-Mod/
+          cp -r mod.hjson content sprites bundles dist/FunMade-Mod/
           if [ -d scripts ]; then cp -r scripts dist/FunMade-Mod/; fi
           if [ -f README.md ]; then cp README.md dist/FunMade-Mod/; fi
           cd dist
@@ -50,3 +41,4 @@ jobs:
           files: FunMade-Mod-*.zip
           fail_on_unmatched_files: true
           generate_release_notes: true
+          prerelease: ${{ contains(github.ref_name, 'alpha') || contains(github.ref_name, 'beta') || contains(github.ref_name, 'rc') }}
