@@ -2,5 +2,5 @@ name: funmade-mod
 displayName: FunMade Mod
 author: FunMade
 description: "[#ff9c5a]Все ванильные юниты Serpulo и Erekir[] из Mindustry (56 штук) — перенесены для тестов и изучения."
-version: "2.0-alpha"
+version: "2.1-alpha"
 minGameVersion: "160"
