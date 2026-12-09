@@ -1,5 +1,28 @@
-# FunMade-mod
-mod for Mindustry
+# FunMade Mod
+
+Mindustry mod that brings all vanilla units — Serpulo and Erekir, game version **v160.8** — back
+into the game as 56 separate, readable units. Each unit is one self-contained JS file you can copy
+into your own mod.
+
+> Мод для Mindustry: ванильные юниты Serpulo и Erekir (v160.8) перенесены в мод как отдельные
+> юниты — 56 штук. Каждый юнит — один самодостаточный JS-файл, который можно скопировать в свой мод.
+
+**Скачать: [последний релиз](https://github.com/Stilltiger45/FunMade-mod/releases/latest)** — файл
+`FunMade-Mod-v1.11.1.zip` в разделе **Assets**.
+
+## Установка
+1. Скачайте `FunMade-Mod-v1.11.1.zip` со страницы релизов.
+2. **Не распаковывайте** архив.
+3. Положите его в папку модов Mindustry:
+   - Windows: `%appdata%/Mindustry/mods/`
+   - Linux: `~/.local/share/Mindustry/mods/`
+   - macOS: `~/Library/Application Support/Mindustry/mods/`
+   - Android: `Android/data/io.anuke.mindustry/files/mods/`
+4. Запустите игру → **Моды** → включите **FunMade Mod** → перезапустите игру, если она попросит.
+5. Юниты появятся в песочнице и в панели юнитов редактора карт, рядом с ванильными.
+
+Нужна игра версии **160** или новее (сборка сделана на v160.8). В моде 56 юнитов:
+35 на Serpulo и 21 на Erekir.
 
 ## Что это
 Ванильные юниты Mindustry **v160.8** (Serpulo и Erekir), перенесённые в мод для изучения и тестов.
@@ -76,3 +99,7 @@ bun src/build.js
 из поля `sprite` и то, что он назван `fm-<юнит>.png`, пишет
 `content/units/<планета>/<ветка>/*.json` и `bundles/*.properties`.
 Контент генерируется с нуля, поэтому переименованный или удалённый юнит не останется в моде.
+
+## Ссылки
+- Релизы (скачать ZIP): https://github.com/Stilltiger45/FunMade-mod/releases
+- Исходный код игры, с которым сверялись юниты: https://github.com/Anuken/Mindustry
