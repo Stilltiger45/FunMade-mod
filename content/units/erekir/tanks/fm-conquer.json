@@ -1,4 +1,5 @@
 {
+  "outlineColor": "1e2027",
   "template": "TankUnitType",
   "type": "tank",
   "hitSize": 46,

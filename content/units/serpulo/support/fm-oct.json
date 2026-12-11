@@ -1,4 +1,5 @@
 {
+  "outlineColor": "1e2027",
   "type": "payload",
   "controller": "DefenderAI",
   "armor": 20,
